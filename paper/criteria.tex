@@ -1,0 +1,104 @@
+\section{Sharp tests for a prescribed split}\label{sec:sharp}
+
+A uniform bound on the angle along an entire edge has an exact threshold. The sharpness assertion here concerns $\bal$ for the prescribed split. It does not limit the freedom to choose a different split.
+
+\begin{theorem}\label{th:angle}
+Fix $m\ge2$ and $0\le\theta\le\pi$. For every boundary-ordered polygon and every split, suppose the angle subtended by $[u,v]$ is at most $\theta$ on the open far edges wherever it is defined. This premise guarantees $\bal\ge0$ for all such splits if and only if
+\begin{equation}\label{eq:cos}
+       \cos\theta\ge c_m:=
+       1-\frac{2m^2+m-1}{2((1+\beta)m^2+\beta^2(m-1))}.
+\end{equation}
+The same equivalence holds with $\G$ in place of $\bal$. In particular the best angle independent of $m$ is $\pi/3$.
+\end{theorem}
+\begin{proof}
+Keep $\beta$ in \eqref{eq:inside}. For the sign $(P-Q)\cdot T\ge0$ the coefficients $ma-\beta w_i$ and $mb-\beta w_i$ are nonnegative and sum to at most $m^2-w_i$. For the other sign put
+\[
+   A=ma+\beta w_i,\quad B=mb+\beta w_i,\quad C=m^2-w_i .
+\]
+To make $|A P-B Q|\le C$ it suffices that
+\[
+ P\cdot Q\ge1-\frac{C^2-(A-B)^2}{2AB}
+         =1-\frac{2m^2+w_i}{2((1+\beta)m^2+\beta^2 w_i)} .
+\]
+The last expression decreases with $w_i$ since $1+\beta-2\beta^2\ge0$. Its maximum is at $w_i=m-1$. This proves sufficiency. The right side of \eqref{eq:cos} is less than $1/2$ and tends to $1/2$.
+
+For necessity suppose $\cos\theta<c_m$ and set $c=\max(\cos\theta,0)<c_m$. Choose unit vectors $P,Q$ with $P\cdot Q=c$. Take the above coefficients for $a=m-1$, $b=1$ and put
+\[
+ u=-P,\quad v=-Q,\quad R=A P-B Q,\quad y=0,\quad x=tR,
+ \qquad 0<t<\frac{2(|R|-C)}{B|R|}.
+\]
+This is possible since $|R|>C$. Use $m-1$ copies of $x$, one $y$, and a cap consisting of $u$ followed by $m$ copies of $v$. The four successive turns of $v,x,y,u$ have determinants of a common sign, with absolute values $tA,tB,1,1+t(A-B)$ times $|\det(P,Q)|$ in some order. Thus the list is in boundary order.
+
+At $sR$ for $s\ge0$ the two radial vectors have dot product $c+h$ where $h=s(A-B)(1+c)+s^2|R|^2\ge0$. Their product of lengths is at most $1+h$ by the arithmetic mean of the squares. The cosine is therefore at least $c$. Also $H(x)>0=H(y)$ since $R\cdot(P-Q)=(A+B)(1-c)>0$. All unequal far pairs cross the partition. Both path estimates are exact and
+\[
+ \bal=\G=Ct|R|+A(1-|P+tR|)-B(1-|Q+tR|).
+\]
+Using $|P+tR|\ge1+tP\cdot R$ and $|Q+tR|\le1+t Q\cdot R+t^2|R|^2/2$ gives $\bal\le t|R|(C-|R|)+Bt^2|R|^2/2<0$.
+\end{proof}
+
+\smhead{Which points must be tested?}
+For each $m\ge3$ take $u=(1,0)$, $v=(0,0)$ and $z=(-2\varepsilon,3\varepsilon)$, with $\varepsilon>0$ small. The cap consists of $m$ copies of $u$ and one $v$. The far block consists of $z$ followed by $m-1$ copies of $z+\varepsilon^2(u-z)$. This is a boundary traversal of a triangle. We have $S\to2$, $D\to m(m+1)$, so the surplus in \eqref{eq:hard} tends to $m(m-1)>0$. Along the far block the angle tends uniformly to $\arccos(2/\sqrt{13})$, about $56.31^\circ$. Lemma~\ref{lem:sixty} applies. The integrand $1-2s^2-2\beta s$ above is strictly negative in the limit even at $\beta=2/3$, so neither that earlier integral nor the weaker one in (27) certifies this split.
+
+In the other direction, no positive angle at the \emph{vertices alone} suffices, even for strictly convex members of $\poly$. Fix $1\le a<m$, put $b=m-a$, and take $h=\varepsilon^2$, $A=1+2\varepsilon$. On the upper arc $y=h(1+A^2-x^2)$ take $a$ distinct abscissas in $[-A,-1-\varepsilon]$ and $b$ in $[1+\varepsilon,A]$, including both outer endpoints, in increasing order. On the lower arc $y=h(x^2-1)$ take $a$ distinct points with abscissas in $[1-\varepsilon,1]$, then the point of abscissa zero, then $b$ with abscissas in $[-1,-1+\varepsilon]$, in decreasing order including $1,-1$. The lower connectors have slopes $\pm\varepsilon/2$ in increasing abscissa order, steeper in absolute value than $2hA$. Strict convexity follows from the opposite curvatures of the two arcs and these endpoint slopes.
+
+Each upper vertex sees the cap endpoints $(\pm1,0)$ at an acute angle of tangent $2y/(x^2+y^2-1)<2\varepsilon$. In the limit the multiplicities at $-1,0,1$ are $m,1,m$, giving $S=4$, $D=2m(m+1)$ and $F_u=F_v=1-m$. The surplus in \eqref{eq:hard} tends to $2m(m-1)>0$. These strict inequalities persist for small $\varepsilon$, while an interior point on the long far edge sees an angle tending to $\pi$.
+\subsection{Optimal depth and the gain beyond it}
+
+As in Lemma~\ref{lem:radial}, let $W$ be any strip width covering the
+far vertices and the two cap endpoints, separated by a cut. No
+assumption on the other cap vertices or on $\poly$ is needed beyond
+boundary order.
+
+\begin{theorem}\label{th:depth}
+For fixed $m\ge2$ and $K\ge0$, the condition $X\ge KW$ guarantees
+$\bal\ge0$ for every such split if and only if $K\ge K_m$, where
+$K_2$ is given in \eqref{eq:k2} and
+\[
+ K_m=\frac{1+r_m\sqrt{2-r_m^2}}{1-r_m^2}\qquad(m\ge3).
+\]
+More precisely, for $K\ge K_m$ the best coefficient of
+$\sum_i w_i\ell_i$ in a lower bound on $\bal$ is
+\begin{equation}\label{eq:profile}
+ \Lambda_m(\rho(K)-r_m),\qquad
+ \rho(K)=\min_{0\le t\le1}
+ \frac{\sqrt{K^2+t^2}-1}{\sqrt{K^2+(1-t)^2}} .
+\end{equation}
+All assertions apply also to $\G$. For $K\ge1$,
+$\rho(K)=(K-1)/\sqrt{K^2+1}$. The best threshold independent of $m$
+is $(4+\sqrt7)/3$. At or above it the best coefficient independent of
+$m$ is $2\rho(K)-1$.
+\end{theorem}
+\begin{proof}
+For $K\ge1$ the minimum is at zero. For $m\ge3$, solving
+$\rho(K)=r_m$ gives $K_m$. If $K\ge K_m$ the two distances to the
+ends of the cut lie between $X$ and $\sqrt{X^2+W^2}$, and
+$X-W\ge\rho(K)\sqrt{X^2+W^2}$. The same inequality applies to
+any pair of points on the cut. For $m=2$, $K_2\le K<1$, testing the
+two ends in the pentagon estimate after Lemma~\ref{lem:height} gives
+$\rho(K)\ge-1/5$. To verify \eqref{eq:clip} here, write
+$L=|u'-v'|>0$. The two absolute vertical offsets from $z$ sum to
+at least $L$. Reduce them to $tL,(1-t)L$ and reduce $X$ to $KL$.
+Both reductions decrease the left side because $\rho(K)<0$, and
+\eqref{eq:profile} gives the claim. Coincident sites need no estimate.
+Apply Lemma~\ref{lem:radial}. If $X=W=0$ the far vertices all coincide.
+
+To see sharpness take $W=1$, $v=f_1=(0,0)$, $u=(0,1)$,
+$f_2=\cdots=f_m=z=(K,1-t)$ and place the remaining cap vertices at
+$v$. Choose $t$ minimizing \eqref{eq:profile}, with $t\le1/2$.
+Indeed, comparing $t$ with $1-t$ for $t\ge1/2$ reduces to
+$(U-V)(U+V-1)\ge0$ for $U=|z-u|$, $V=|z-v|$.
+Thus $H(z)\le0<H(f_1)$ and all unequal pairs of far points cross the
+partition. Only the first edge moves, and
+\begin{equation}\label{eq:triangle-test}
+ \frac{\bal}{(m-1)V}=\frac{\G}{(m-1)V}
+             =\Lambda_m\left(\frac{U-1}{V}-r_m\right).
+\end{equation}
+This proves optimality. For $K<K_m$ use the same construction with
+$t=0$ if $m\ge3$. If $m=2$ use $t=r/(1+2r)$ from \eqref{eq:k2}.
+At $K=K_2$ one has $U+V/5=1$, by equality in the two Cauchy--Schwarz
+estimates. The sum decreases strictly at smaller $K$, proving failure,
+including at $K=0$ by the same formula. Taking $m\to\infty$ proves
+the uniform assertions, since $r_m\uparrow1/2$ and $\Lambda_m\downarrow2$.
+\end{proof}
+
+

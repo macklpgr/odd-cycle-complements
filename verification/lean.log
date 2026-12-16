@@ -1,0 +1,761 @@
+UTC 2026-12-16T15:09:51.379903+00:00
+command python3 -B check.py
+input 03ab9af74bbe7d6c1620748cb727e6d80d26fae2241c558dbccfbc1c511e3d8a check.py
+input 62d7dfc989455645707ae4675c913a7198bfe6c03650d5449a659a7d6db41494 roots.json
+input 3f167144d0a86cb7daba578ee9972dfeb91d57f0ab37a5e6427c42fa5ad74b90 headlines.json
+input 42779d67b81608af8a12aa4328d2ab47ca201925b3b2bd68369587b5340bb434 lean-toolchain
+Lean (version 4.24.0, arm64-apple-darwin23.6.0, commit 797c613eb9b6d4ec95db23e3e00af9ac6657f24b, Release)
+dependency Mathlib f897ebcf72cd16f89ab4577d0c826cd14afaafc7
+manifest sha256 d1208145605d20579ecc91977126e7647e0216a3f7b7d2b9a55d33d040bcd0b8
+dependency plausible dfd06ebfe8d0e8fa7faba9cb5e5a2e74e7bd2805
+dependency LeanSearchClient 99657ad92e23804e279f77ea6dbdeebaa1317b98
+dependency importGraph d768126816be17600904726ca7976b185786e6b9
+dependency proofwidgets 556caed0eadb7901e068131d1be208dd907d07a2
+dependency aesop 725ac8cd67acd70a7beaf47c3725e23484c1ef50
+dependency Qq dea6a3361fa36d5a13f87333dc506ada582e025c
+dependency batteries 8da40b72fece29b7d3fe3d768bac4c8910ce9bee
+dependency Cli 91c18fa62838ad0ab7384c03c9684d99d306e1da
+targets ['RigidityExample', 'SharpSplit', 'SharpExample', 'Triangle15', 'Sixty', 'FixedDepth', 'SharpDepth', 'DeepCAT0', 'ExactBlocks'] local 138 overlay 43
+Mathlib 237dc963133e492862ea9affbd49967bb20851085cef2b71aa6dc248522f543b Mathlib/Topology/Instances/Real/Lemmas.lean
++ lean -j 1 -o extra/Mathlib/Topology/Instances/Real/Lemmas.olean Mathlib/Topology/Instances/Real/Lemmas.lean
+Mathlib 56713dfee43b549162e6c96e840733ecf5dfba45da894cc574a2ba0f952b63cc Mathlib/Analysis/Calculus/Deriv/Inv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/Deriv/Inv.olean Mathlib/Analysis/Calculus/Deriv/Inv.lean
+Mathlib 76dbab1689d784d404ce4aea70bd0c0ae4eddb6218dcc1090f01c41e799bed33 Mathlib/Analysis/Calculus/Deriv/CompMul.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/Deriv/CompMul.olean Mathlib/Analysis/Calculus/Deriv/CompMul.lean
+Mathlib 7924c54ff7f0242d015c3773483b2ca4dfa393867769ae96a92e2314fc369118 Mathlib/Analysis/Calculus/Deriv/Shift.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/Deriv/Shift.olean Mathlib/Analysis/Calculus/Deriv/Shift.lean
+Mathlib 2998b75f973ef025271aa7d7b36b7981eb7ba7a98f36c7b19602c71635301c72 Mathlib/Analysis/Calculus/Deriv/ZPow.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/Deriv/ZPow.olean Mathlib/Analysis/Calculus/Deriv/ZPow.lean
+Mathlib 3fa2244c771eee1bdfa351d3ae09928f265c7431b0cf90f2b7cc05c2207368a5 Mathlib/Analysis/Calculus/LogDeriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/LogDeriv.olean Mathlib/Analysis/Calculus/LogDeriv.lean
+Mathlib 8a3cfab5075de39148147504108aa4e7f4f85fb4be76154aa400620dae1c5312 Mathlib/Analysis/Calculus/ContDiff/RCLike.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/ContDiff/RCLike.olean Mathlib/Analysis/Calculus/ContDiff/RCLike.lean
+Mathlib f9d3e742f95afc19865b18035163776f7e8a3e614c6f0ac1712ff7654d026a38 Mathlib/Analysis/Calculus/IteratedDeriv/Defs.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/IteratedDeriv/Defs.olean Mathlib/Analysis/Calculus/IteratedDeriv/Defs.lean
+Mathlib 4807bcced72f77540db8c36a8ab40042b378ba23c3f6df869904f6c1b7f30282 Mathlib/Analysis/Calculus/IteratedDeriv/Lemmas.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Calculus/IteratedDeriv/Lemmas.olean Mathlib/Analysis/Calculus/IteratedDeriv/Lemmas.lean
+Mathlib eadbb5862732e6127ade72c6b720e5bca0d40a326c68add400ea7310517f8b05 Mathlib/Analysis/Complex/RealDeriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Complex/RealDeriv.olean Mathlib/Analysis/Complex/RealDeriv.lean
+Mathlib 35c6abdf6e9314c3495b5f2d31e02d4d179753851d69f20facb014c89c5c64ef Mathlib/Algebra/Ring/Action/ConjAct.lean
++ lean -j 1 -o extra/Mathlib/Algebra/Ring/Action/ConjAct.olean Mathlib/Algebra/Ring/Action/ConjAct.lean
+Mathlib d0f21d565152e8945280d88e6bdd6f08eea696543e1c10d389bdb3ff7b4a7298 Mathlib/Data/Nat/Factorial/Cast.lean
++ lean -j 1 -o extra/Mathlib/Data/Nat/Factorial/Cast.olean Mathlib/Data/Nat/Factorial/Cast.lean
+Mathlib 04d9cce502e7528dcc878d09aa9ea95fb564c3aff2852f884b0151195973a05e Mathlib/Data/Nat/Choose/Cast.lean
++ lean -j 1 -o extra/Mathlib/Data/Nat/Choose/Cast.olean Mathlib/Data/Nat/Choose/Cast.lean
+Mathlib a46c22a6ee6bc6d24bd0dfd0699d49493c8d4ef1ae53afb7d1e2c9af16d65aad Mathlib/Analysis/SpecificLimits/RCLike.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecificLimits/RCLike.olean Mathlib/Analysis/SpecificLimits/RCLike.lean
+Mathlib d3879c32321ae5856526c3569daaa8a3102e88603a5a03755751f7d09f58b921 Mathlib/Analysis/Normed/Algebra/Exponential.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Normed/Algebra/Exponential.olean Mathlib/Analysis/Normed/Algebra/Exponential.lean
+Mathlib 99e8b208d7a8c799de448491be0de36d47da8e175fb7d300b9906d923af69dfd Mathlib/Topology/MetricSpace/CauSeqFilter.lean
++ lean -j 1 -o extra/Mathlib/Topology/MetricSpace/CauSeqFilter.olean Mathlib/Topology/MetricSpace/CauSeqFilter.lean
+Mathlib e800ba488362fa6e269a8c8966e7bf5a25a07b31e5a2cb958e8fe882740d6b28 Mathlib/Analysis/SpecialFunctions/Exponential.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Exponential.olean Mathlib/Analysis/SpecialFunctions/Exponential.lean
+Mathlib c3954a208e260975a5a1613f0a834b3175f645ec3d36f1ccc666bc982b72105a Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/ExpDeriv.olean Mathlib/Analysis/SpecialFunctions/ExpDeriv.lean
+Mathlib 7ab422b2186cf0f156b20f6ff7085fac967546306b12ef8e7d53a61de541ed1c Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Log/Deriv.olean Mathlib/Analysis/SpecialFunctions/Log/Deriv.lean
+Mathlib f4a04ae6de42863e879c0cb6f8ff2b17ecb0097cf7171fef8c8e324421ad72bc Mathlib/Order/Monotone/Union.lean
++ lean -j 1 -o extra/Mathlib/Order/Monotone/Union.olean Mathlib/Order/Monotone/Union.lean
+Mathlib 20990d52f2850f7ad0eb249f3c531233c16d2d99766622e559aca851db12b01f Mathlib/Order/Monotone/Odd.lean
++ lean -j 1 -o extra/Mathlib/Order/Monotone/Odd.olean Mathlib/Order/Monotone/Odd.lean
+Mathlib 82ce65b2851350d01aef1d333324db1c272cb072f3a3856fa5393fc540bb5a48 Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.olean Mathlib/Analysis/SpecialFunctions/Trigonometric/Deriv.lean
+Mathlib d5a663f7561b3c23b99fa3f94957c96e0db7c824f76cdbe203f2e48d82f44a7c Mathlib/Analysis/Convex/Deriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Convex/Deriv.olean Mathlib/Analysis/Convex/Deriv.lean
+Mathlib e4b530e988f2b52d783e24be51a9c85864ab6097155b153f7fd207833c50916f Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Convex/SpecificFunctions/Deriv.olean Mathlib/Analysis/Convex/SpecificFunctions/Deriv.lean
+Mathlib 1040db476c3de61f0a627ebe2d2e6254e05f4cf002e91287efdebac9817a9d87 Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.olean Mathlib/Analysis/SpecialFunctions/Trigonometric/Complex.lean
+Mathlib 68355e5e160d0ffd65eac3e3145639c86f0b4a01d9342fc83cfd1f2f7e3107a8 Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.olean Mathlib/Analysis/SpecialFunctions/Trigonometric/Arctan.lean
+Mathlib e8c04d982fd243cfc00b1f22dcff72950b0a1765a133ba30b462afe219e3a4e3 Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.olean Mathlib/Analysis/SpecialFunctions/Trigonometric/ComplexDeriv.lean
+Mathlib 45dce49c6a8ff131909fd05bd63d994a438b43c5585ccc7f05b57fdc76adfde6 Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.olean Mathlib/Analysis/SpecialFunctions/Trigonometric/ArctanDeriv.lean
+Mathlib acfdfeadc0a3c275fc3011d4c9736d000be7beacdae7343e9a986c3f17b29a80 Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
++ lean -j 1 -o extra/Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.olean Mathlib/Analysis/SpecialFunctions/Trigonometric/Bounds.lean
+Mathlib 782ed2bada2bd8785cacd4ffa5c58d6208355a7111d13248027dc47ab4987da6 Mathlib/Analysis/Real/Pi/Bounds.lean
++ lean -j 1 -o extra/Mathlib/Analysis/Real/Pi/Bounds.olean Mathlib/Analysis/Real/Pi/Bounds.lean
+Mathlib 4566b081f2a27d28e93f47b743ff110bc1509d3360adb9058795b05d4a749e98 Mathlib/Data/Fin/Tuple/Sort.lean
++ lean -j 1 -o extra/Mathlib/Data/Fin/Tuple/Sort.olean Mathlib/Data/Fin/Tuple/Sort.lean
+Mathlib a5b72d768373db5d0674e4b959759abe63aabdfb311966f82fc375460c24a3e1 Mathlib/Combinatorics/SimpleGraph/Init.lean
++ lean -j 1 -o extra/Mathlib/Combinatorics/SimpleGraph/Init.olean Mathlib/Combinatorics/SimpleGraph/Init.lean
+Mathlib a4792a5c08bd1a4291e12a9e13c0d00e823645e6874a5653c2c83dfbc3a688ec Mathlib/Data/Sym/Sym2/Init.lean
++ lean -j 1 -o extra/Mathlib/Data/Sym/Sym2/Init.olean Mathlib/Data/Sym/Sym2/Init.lean
+Mathlib 1fa7be9acb04db7739a2bf4161ba6b1c85ce9d92a880c530144465a429641154 Mathlib/Data/Sym/Sym2.lean
++ lean -j 1 -o extra/Mathlib/Data/Sym/Sym2.olean Mathlib/Data/Sym/Sym2.lean
+Mathlib f7ac7ac05ff1149a0982a820597d840c0918677fe44e803700ea00db22c65710 Mathlib/Combinatorics/SimpleGraph/Basic.lean
++ lean -j 1 -o extra/Mathlib/Combinatorics/SimpleGraph/Basic.olean Mathlib/Combinatorics/SimpleGraph/Basic.lean
+Mathlib 43745f1bd9d5c4c81ecf963b7646a904b94b63285b067fb7a9a7d8270a13feb5 Mathlib/Combinatorics/SimpleGraph/Dart.lean
++ lean -j 1 -o extra/Mathlib/Combinatorics/SimpleGraph/Dart.olean Mathlib/Combinatorics/SimpleGraph/Dart.lean
+Mathlib faff36fd800d8c01cee599e5962267f6318c3190dd5e00c297fbe9481496e96a Mathlib/Data/FunLike/Fintype.lean
++ lean -j 1 -o extra/Mathlib/Data/FunLike/Fintype.olean Mathlib/Data/FunLike/Fintype.lean
+Mathlib a7fd444480289c602237591c062a54e8803222ee90fac9efe66ae264255749d1 Mathlib/Combinatorics/SimpleGraph/Maps.lean
++ lean -j 1 -o extra/Mathlib/Combinatorics/SimpleGraph/Maps.olean Mathlib/Combinatorics/SimpleGraph/Maps.lean
+Mathlib 0703c37c069b2f73d4abff7a17a4426036593d30303b14b2b8764c92f3353081 Mathlib/Data/List/Sym.lean
++ lean -j 1 -o extra/Mathlib/Data/List/Sym.olean Mathlib/Data/List/Sym.lean
+Mathlib 0c0c187c5c415bd489cdb79b76c6f943398f440b31a44cba87bd1e4afeb1d189 Mathlib/Data/Multiset/Sym.lean
++ lean -j 1 -o extra/Mathlib/Data/Multiset/Sym.olean Mathlib/Data/Multiset/Sym.lean
+Mathlib a18477823b170289c6eca5e5437c116256ca38edcd7f3920fe15cebd00924c6c Mathlib/Data/Finset/Sym.lean
++ lean -j 1 -o extra/Mathlib/Data/Finset/Sym.olean Mathlib/Data/Finset/Sym.lean
+Mathlib 1a7213e055ec27dcfb04b3c159bc9a1c57779e5f48a99afe27e3af60732ffda1 Mathlib/Data/Sym/Card.lean
++ lean -j 1 -o extra/Mathlib/Data/Sym/Card.olean Mathlib/Data/Sym/Card.lean
+Mathlib 787d013b9e3ccf887fc00375357941ceb865a216076231964be3684f4d61d449 Mathlib/Combinatorics/SimpleGraph/Finite.lean
++ lean -j 1 -o extra/Mathlib/Combinatorics/SimpleGraph/Finite.olean Mathlib/Combinatorics/SimpleGraph/Finite.lean
+source 7960bb9bb5008d5472b691778e66ea106ccfa235993adf6682284431adea91d7 majorization/src/CapsetPaper/Metric/Geodesic.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Geodesic.olean CapsetPaper/Metric/Geodesic.lean
+source 28d22fe603776801fe773b8d2eff12f13104177d56bb22a86c1ea46e92c5cd87 majorization/src/CapsetPaper/Metric/CAT0.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/CAT0.olean CapsetPaper/Metric/CAT0.lean
+source 11a51e718a397e1406ca93edf60f651bb769df1a0d6404abf8d8cca9afee0814 majorization/src/CapsetPaper/Metric/CAT1.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/CAT1.olean CapsetPaper/Metric/CAT1.lean
+source 04ca23e0050a16618c7b3be2946375318d21df9cdf164323f98ed1eb601973de majorization/src/CapsetPaper/Metric/Angle.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Angle.olean CapsetPaper/Metric/Angle.lean
+source 666ff0f190cfa8758d65d0528754910b12a261fad6eb78eb61239f0a3f7ddb00 majorization/src/CapsetPaper/Metric/Directions.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Directions.olean CapsetPaper/Metric/Directions.lean
+source 49ef1363b0d8d5d2151050663478df69bb8a1766ffb59266cd43a79af35b2b2f majorization/src/CapsetPaper/Metric/Cone.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Cone.olean CapsetPaper/Metric/Cone.lean
+source e84a44bd88c5d266cf0139c9f798641104628c51a9dc5d6e7cedc36dcda78052 majorization/src/CapsetPaper/Metric/Ultralimit.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Ultralimit.olean CapsetPaper/Metric/Ultralimit.lean
+source 9d6613c8c4cea81f5901afc66ab9363ab7ac06a952cc8a67655c30e66c79b087 majorization/src/CapsetPaper/Metric/Library.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Library.olean CapsetPaper/Metric/Library.lean
+source c022610a0a5fba8369f304ac61305c6983bc6887b5446abba2fc7e32ba9e7a75 majorization/src/CapsetPaper/Metric/Proof/CAT0Basic.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/CAT0Basic.olean CapsetPaper/Metric/Proof/CAT0Basic.lean
+'CapsetPaper.Geom.cat0_stewart' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cat0_uniquelyGeodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cat0_bergNikolaev' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cat0_book_row' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d303f130413dd9903b26678725e54a5603a8fe75b5042d9e0b85ed84a6cf873c majorization/src/CapsetPaper/PartII/Maj/LemmaS.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/LemmaS.olean CapsetPaper/PartII/Maj/LemmaS.lean
+source f37dc8d0e5a8faf49dbe4550e151b0a6a676fa8e62647cf848b5746f4f8c19b1 majorization/src/CapsetPaper/PartII/Maj/Plane.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/Plane.olean CapsetPaper/PartII/Maj/Plane.lean
+source 63782111767663617cf549845bbf4c05ed4ce18a94830ca1630822b6105c3388 majorization/src/CapsetPaper/PartII/Maj/Poly.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/Poly.olean CapsetPaper/PartII/Maj/Poly.lean
+source 9783b3ecc9c76da96e887cf33a26587e2a814c43f18a1620e78f76c7a4ca4d24 majorization/src/CapsetPaper/PartII/Maj/State.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/State.olean CapsetPaper/PartII/Maj/State.lean
+source 319e3148becdd43d0aecc70b2d01d98148101f8a0eca2bf4577fc9f3692937ed majorization/src/CapsetPaper/Metric/Proof/Ptolemy.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/Ptolemy.olean CapsetPaper/Metric/Proof/Ptolemy.lean
+'CapsetPaper.Geom.cat0_Ptolemaic' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d89ae4e2d6495c514c001b3a85f4e9bdf8d9efa26815e207108a8f28db2aa148 majorization/src/CapsetPaper/Metric/Proof/Angle.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/Angle.olean CapsetPaper/Metric/Proof/Angle.lean
+'CapsetPaper.Geom.cat0_angle_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cat0_alexAngle_le_compAngle' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 2b3a459f258f63fcbbe0a6c057c07e2cc12e4e7d50d3685a0a0e085a04cf6176 majorization/src/CapsetPaper/Metric/Proof/FirstVariation.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/FirstVariation.olean CapsetPaper/Metric/Proof/FirstVariation.lean
+'CapsetPaper.Geom.cat0_first_variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 2e52f1da20865685239e9752aad870163a82d376496322550dec3223e50bee60 majorization/src/CapsetPaper/Metric/Proof/AngleTriangle.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/AngleTriangle.olean CapsetPaper/Metric/Proof/AngleTriangle.lean
+'CapsetPaper.Geom.alexAngle_triangle_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+source b4fdbe2a5fba986ce40934b4abdabd1e9995a82ee50748545e0ea6819a7dcbec majorization/src/CapsetPaper/Metric/Proof/Cone.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/Cone.olean CapsetPaper/Metric/Proof/Cone.lean
+'CapsetPaper.Geom.cone_formula_triangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cone_exists_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cone_antipodal_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 644be4fec9c1733f87c49dbeba64c54e18937a3c7cba05a78ed0e4c5fd0dbe6a majorization/src/CapsetPaper/Metric/Proof/ConeGeod.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/ConeGeod.olean CapsetPaper/Metric/Proof/ConeGeod.lean
+'CapsetPaper.Geom.cone_isGeodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.cone_sector_geodesic' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 86dd9365a8c23ec33138a9dc99f942df2c47678f433dd21ad39bc9b602a80851 majorization/src/CapsetPaper/Metric/Proof/RTree.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/RTree.olean CapsetPaper/Metric/Proof/RTree.lean
+'CapsetPaper.Geom.RTree_CAT0_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 1bd5f07e7392889845e1a33ae8e640bdc09cbcec8620a1f90865ac65bb23a943 majorization/src/CapsetPaper/Metric/Proof/CAT1Basic.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/CAT1Basic.olean CapsetPaper/Metric/Proof/CAT1Basic.lean
+'CapsetPaper.Geom.CAT1_unique_geodesic_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d540d810463c18917e5b7a1e2f7f24e7bbe7ca931eba8f524513d4049381e1f9 majorization/src/CapsetPaper/Metric/Proof/SphComp.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/SphComp.olean CapsetPaper/Metric/Proof/SphComp.lean
+'CapsetPaper.Geom.cat1_sph_stewart' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 30f5963ab3f95f1978b0d6ba052b3608a98a20c0d63c17aa7593d032d5cab228 majorization/src/CapsetPaper/Metric/Proof/ConeCN.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/ConeCN.olean CapsetPaper/Metric/Proof/ConeCN.lean
+'CapsetPaper.Geom.cone_CAT0_of_CAT1' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 57f8bc800905f715a7db92bca8f1d55c443c797e727c7d04e2d14d306d227f90 majorization/src/UnitAngle.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/UnitAngle.olean UnitAngle.lean
+'CapsetPaper.Geom.unitAngleTriangle' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 5222c85764a32ece1f9346af21e5c4eea6695d2c08ab5998e8669de520cae063 majorization/src/CapsetPaper/PartII/Maj/Trunc.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/Trunc.olean CapsetPaper/PartII/Maj/Trunc.lean
+source 1b1a2fe98b79f75aaabf7d68eeb83255344b3009e8b36af189fbc06aed08bd13 majorization/src/CapsetPaper/PartII/Maj/Sector.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/Sector.olean CapsetPaper/PartII/Maj/Sector.lean
+source c1841185d1394da3fddc8d5763137a187eb49253e70a64b5542db6ff9497b93e majorization/src/CapsetPaper/PartII/Maj/Merge.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/Merge.olean CapsetPaper/PartII/Maj/Merge.lean
+source 7c9f1a39767fee304d9dae5c8ccc868f57e4b8b9c51bd2ea55dd87eaec5f5b5a lean/AngleBound.lean
++ lean -j 1 -o objects/AngleBound.olean AngleBound.lean
+'Balanced.gradient_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.angle_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.far_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.far_edge_sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 9548a98b159bcfb2b02115189e8520959c012e4e067a1389e6485660585699db lean/Chains.lean
++ lean -j 1 -o objects/Chains.olean Chains.lean
+source 0f2499998b7ff96c12e7962da6934c503b2e97dba18d96c75ee281b2342bc236 lean/Polygon.lean
++ lean -j 1 -o objects/Polygon.olean Polygon.lean
+source 6c8a6b0bcd76fddb2f3080e962b54d2fcd863524bb4671b07685b82580819009 lean/StripData.lean
++ lean -j 1 -o objects/StripData.olean StripData.lean
+source 328660317deedf4a862c5cf2e5b598cf012ff1baaf1ae0e3912757e0a2189a6c formal/Cycle.lean
++ lean -j 1 -o objects/Cycle.olean Cycle.lean
+source 46653a57ffdc4c026009538a4d46065a5b7c1eb179d5ce834aadfab8069c51d4 lean/TourOrder.lean
++ lean -j 1 -o objects/TourOrder.olean TourOrder.lean
+'OddCycle.Tour.run_of_steps' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d02b9f9c073526e973f42843be045d77d61e0ad849912ce691c5ae535ba0a97f lean/TurnOrder.lean
++ lean -j 1 -o objects/TurnOrder.olean TurnOrder.lean
+'OddCycle.Tour.halfturn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tour.run_of_turn' depends on axioms: [propext, Classical.choice, Quot.sound]
+source ac3d5c5ac32e0b0dc0cb71246bc682afcc75e6af7d96458e721f7bd00e5c8d6b lean/PolygonTurn.lean
++ lean -j 1 -o objects/PolygonTurn.olean PolygonTurn.lean
+'OddCycle.Tomar.point_dist' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+source fe48d34cd352f09f5ef58e0c88643fe49908ed892621231e846b114e4a7d0470 majorization/src/CapsetPaper/PartII/Maj/Main.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/PartII/Maj/Main.olean CapsetPaper/PartII/Maj/Main.lean
+source decdcffcc15c92890c69e7b418b2b22f407aed0d929adbed79f0c9af1202fbf1 majorization/src/CapsetPaper/Metric/Proof/CAT0Comparison.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/CapsetPaper/Metric/Proof/CAT0Comparison.olean CapsetPaper/Metric/Proof/CAT0Comparison.lean
+'CapsetPaper.Geom.CAT0_iff_comparison_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 3ee38982d827d4d029e4990a267ae14a0b9e09faf5cc1d948aa0dd68b0a5608f formal/Average.lean
++ lean -j 1 -o objects/Average.olean Average.lean
+source f7dcd9d9d9eb71bab490501628033d3e2c8b68351e666dd43eabca22ea456ffb formal/SupportQuad.lean
++ lean -j 1 -o objects/SupportQuad.olean SupportQuad.lean
+'OddCycle.Support.Row.circle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Support.row' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 010bc26fc39b3add54341d35884651fa7d2ff10d6d793ee630af67e668530d2d formal/Moments.lean
++ lean -j 1 -o objects/Moments.olean Moments.lean
+'OddCycle.Axes.KB_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Axes.KB_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+source a015b6ae7f57b9a0bcebefc59a2771a1efea633b8e8ce06d21f774f78aaca164 formal/Triple.lean
++ lean -j 1 -o objects/Triple.olean Triple.lean
+'OddCycle.Axes.tri_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Axes.circle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 6e6a412c3c02dd94e7d0a9569e9d580cfc6f42c1cc6bbff029bd6c7a3318fe12 formal/Windows.lean
++ lean -j 1 -o objects/Windows.olean Windows.lean
+'OddCycle.window_moment' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 247cd9c7c7475a0c74b8bd2831650f235996415eada7206cae6ac73042316f13 formal/Paths.lean
++ lean -j 1 -o objects/Paths.olean Paths.lean
+'OddCycle.total_deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+source ebafa45fbddf81cffaa2498f3d57306570f8d0402abbd3ed03ce0449ff85e397 formal/Constants.lean
++ lean -j 1 -o objects/Constants.olean Constants.lean
+source c3c93affad621457ecb829edd340f957847fed1780303d1b6c1daae470361a52 formal/Directions.lean
++ lean -j 1 -o objects/Directions.olean Directions.lean
+'OddCycle.Frame.second_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Frame.determinant' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 1e21e4280ea1bfeea8d35bd85361f79702a9c8ec8b1ae82e31972c53ad4c1b39 formal/Principal.lean
++ lean -j 1 -o objects/Principal.olean Principal.lean
+'OddCycle.frame_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 158c58670cc33fe3bf4b8f3a0f67ac6d1f4f8a278701593023ca31a8e93a6de7 formal/Bessel.lean
++ lean -j 1 -o objects/Bessel.olean Bessel.lean
+'OddCycle.Axes.bessel' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 8a91f0816fc98a4c98b19935754bde3b07223ba0bca8bbdf4e4e8ecb64a65287 formal/Quantiles.lean
++ lean -j 1 -o objects/Quantiles.olean Quantiles.lean
+'OddCycle.value_ge_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.value_gt_count' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 941b242a8bab83b6d0ee2da88433ab56addffb08043d5f7ebbf4ee9b6e18f5e7 formal/Variation.lean
++ lean -j 1 -o objects/Variation.olean Variation.lean
+'OddCycle.variation' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 10c70c2eee6008fe530ae715c3ebfd6e99d83aca2fc70b204b46c1f3e892dd49 formal/Aspect.lean
++ lean -j 1 -o objects/Aspect.olean Aspect.lean
+'OddCycle.Frame.aspect' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d4798bc2b0a52d499918fa2ea0a41d91e6a45d8a72c552577a9faf1b4e738bec formal/Directional.lean
++ lean -j 1 -o objects/Directional.olean Directional.lean
+'OddCycle.Support.direction' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Support.mean' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Frame.unit' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 59e12eb9f947c221067734aaca711b8f43365311b3020735ed44c8c6f8e34afa formal/MonotoneArc.lean
++ lean -j 1 -o objects/MonotoneArc.olean MonotoneArc.lean
+'OddCycle.monotone_arc' depends on axioms: [propext, Classical.choice, Quot.sound]
+source ac464c53fa0609d41bcf41697cb4820e49116ca7910f0c118cde5dcf94e75df8 formal/ArcTilt.lean
++ lean -j 1 -o objects/ArcTilt.olean ArcTilt.lean
+'OddCycle.Frame.tilt_at' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 3d85c239c0072c64af0327c6ec858bfd8c77babf2a4215e996ee681967e484e6 lean/StripScalar.lean
++ lean -j 1 -o objects/StripScalar.olean StripScalar.lean
+'Balanced.StripBounds.low_linear' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.dot_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 61e766c354719544074a8d284793f9381ef2afb3a2e4746f79dc17ddb36c4e09 lean/StripPlane.lean
++ lean -j 1 -o objects/StripPlane.olean StripPlane.lean
+'Balanced.Strip.low_changes' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Strip.high_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Strip.crossing' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 63f248541ec505ee7a40de2e874269a4dd259d98639eb2c68fe27d9163c636c2 lean/Segment.lean
++ lean -j 1 -o objects/Segment.olean Segment.lean
+'Balanced.monotone_segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.onEdge_distance_deriv' depends on axioms: [propext, Classical.choice, Quot.sound]
+source c8fa68abca0956609de0a0346958562a03f3a373d6817996b9f48dbff2627025 lean/Lower.lean
++ lean -j 1 -o objects/Lower.olean Lower.lean
+'Balanced.lowerSum_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.lowerSum_le_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 9a317a36cb70079f258298487d6251b8673e75cf5c3fc2f641a2ed797231c03c lean/FarEdge.lean
++ lean -j 1 -o objects/FarEdge.olean FarEdge.lean
+'Balanced.projected_difference' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.far_signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.edgeGain_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.lowerSum_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 590c08b44fc262e57e08add25cd1401bc0c64e506adece37ba6c44e2733c5d8b lean/StripGain.lean
++ lean -j 1 -o objects/StripGain.olean StripGain.lean
+'Balanced.gain_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.pay_le_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.rate_cut' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Strip.low_pay' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 69112a724965acb911e1f5bbe728401a502c026f4d231abcdaacafd1399047f0 lean/StripChain.lean
++ lean -j 1 -o objects/StripChain.olean StripChain.lean
+'Balanced.weighted_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.suffix_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.half_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 96c623edd9a479de85215e3da955d962bf4a922663619efb04c8980d1c70d0fe lean/CapEdge.lean
++ lean -j 1 -o objects/CapEdge.olean CapEdge.lean
+'Balanced.clipped_pythagoras' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.cap_edge' depends on axioms: [propext, Classical.choice, Quot.sound]
+source c888f774bf8c19beac45f4429bb91199f53936c5d9abcd4fa1b8366e78e767e7 lean/Collapse.lean
++ lean -j 1 -o objects/Collapse.olean Collapse.lean
+'Balanced.collapse_average' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.collapsed_nearer_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.collapsed_nearer_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+source a359979af5c49b39e2a4b57d86ce4a56875e40bb50bac2f9ca60265eb729ad05 lean/Balance.lean
++ lean -j 1 -o objects/Balance.olean Balance.lean
+'Balanced.fixed_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.energy_le_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+source ffb31f0ecbaa883d9c1407e7a2ab79982b0c3525ef7c7ed04eef2bc6b1ede8f9 lean/Sixty.lean
++ lean -j 1 -o objects/Sixty.olean Sixty.lean
+'Balanced.split_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.finite_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+source f3ae143b1e0d3a2acea4ba949f3ee7d582d74df9c5f8fa100c55f0495273f342 lean/Strip.lean
++ lean -j 1 -o objects/Strip.olean Strip.lean
+'Balanced.lower_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.strip_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.strip_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 11c2f7238865c61521fae123358ae9f79ddeddbe2caa645132ef4b499a94b1a8 lean/NumericCore.lean
++ lean -j 1 -o objects/NumericCore.olean NumericCore.lean
+'OddCycle.Numeric.projection_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Numeric.eta_from_det' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Numeric.strip_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+source b8bbcfc6ddc880c747b85f85f3ad623e941262c0033eac27070176dcd746c5bf formal/PeakNumbers.lean
++ lean -j 1 -o objects/PeakNumbers.olean PeakNumbers.lean
+'OddCycle.Frame.peak_numbers' depends on axioms: [propext, Classical.choice, Quot.sound]
+source fe60720663c934af18bd112bbe60e299ce9b60f906e4bf947b00769e418a0b32 lean/PeakData.lean
++ lean -j 1 -o objects/PeakData.olean PeakData.lean
+source 6e4e00d71ed881e038fd77d1b0edc8c4fcff904ce910499e27298520d7175e2b lean/SmallData.lean
++ lean -j 1 -o objects/SmallData.olean SmallData.lean
+source 89be423a70ab18b65b99fbf8f80462c4985643fd14cfd3ad5cb9b72605526c92 formal/ShortAspect.lean
++ lean -j 1 -o objects/ShortAspect.olean ShortAspect.lean
+'OddCycle.unit_tangent' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Frame.two_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.short_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+source dcf57aa5705a67aa7cfd4163aeb06c1bb97687366087bfef20a384db47d8bfa0 formal/RadialDepth.lean
++ lean -j 1 -o objects/RadialDepth.olean RadialDepth.lean
+'OddCycle.radial_algebra' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Frame.radial' depends on axioms: [propext, Classical.choice, Quot.sound]
+source cd82250a63adb0d15e1aebb833358eedebea38b666f58fa4e96e7d8c6f818c72 lean/MedianBlock.lean
++ lean -j 1 -o objects/MedianBlock.olean MedianBlock.lean
+'OddCycle.Median.weak_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Median.insert_run' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Median.median_window' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 6a6a8334b4ce8b5f5f3bec7e543156ae8108beb0d4c9bf62ac74e92ad137d881 lean/MedianStrip.lean
++ lean -j 1 -o objects/MedianStrip.olean MedianStrip.lean
+'OddCycle.median_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.median_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+source f31b741283eb7b70205424e7150a5789a130a7c90efa661f81813c7cc1551a3e lean/PeakGain.lean
++ lean -j 1 -o objects/PeakGain.olean PeakGain.lean
+'Balanced.peak_coefficients' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.peak_arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.peakWeight_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.potential_le_rate' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 37b34e8daaf36720e543b8e2b869e03c8759b7236c3a593d04ae0ceba4b70d28 lean/Peak.lean
++ lean -j 1 -o objects/Peak.olean Peak.lean
+'Balanced.peak_suffix' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.peak_half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.peak_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.peak_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 394e2472546ecf446968f8ce6785fb68c503eac0df00ebc9dcc7c440b1135227 lean/CyclicTransport.lean
++ lean -j 1 -o objects/CyclicTransport.olean CyclicTransport.lean
+'OddCycle.Transport.block_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Transport.average_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.split_to_max' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 92e03b945e08c60efbe0505280300bb0adb0d74e42301ff7dd8b04fe1d4868f6 lean/CyclicMass.lean
++ lean -j 1 -o objects/CyclicMass.olean CyclicMass.lean
+'OddCycle.Transport.witness_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Transport.witness_quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Transport.score_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Transport.mass_of_score' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.max_to_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.split_to_mass' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 1692be72150ff27f0862774826aa8047c87f9875270492bf659ac68fded1a921 formal/PeakSplit.lean
++ lean -j 1 -o objects/PeakSplit.olean PeakSplit.lean
+'OddCycle.signed_median' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Frame.peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.split_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.max_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.mass_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 09ef3db55c77f954d7239d9904f97d7e0ed6aa3de4443146844529b09069e99e lean/ThreeDistance.lean
++ lean -j 1 -o objects/ThreeDistance.olean ThreeDistance.lean
+'Balanced.Sites.ptolemy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Sites.swapped_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.three_distance' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.twoSite_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 4ba1d3edb9156b66fea6a376054e18c081a46489d164a96fbd66ba0d5b5d4816 lean/SiteGeometry.lean
++ lean -j 1 -o objects/SiteGeometry.olean SiteGeometry.lean
+'Balanced.Sites.Band.clip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Sites.Band.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Sites.Band.cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 3737c25f7b28dcc2497f5d49de9512104c7c9a2ac0df3113c41a50e1c6ce1e8b lean/ThreeStrip.lean
++ lean -j 1 -o objects/ThreeStrip.olean ThreeStrip.lean
+'Balanced.Sites.Band.compare' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Sites.slope_of_cosine' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.three_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 6f78f6962f28b2f7d5697891cfa9e88d97cf945e10d6317f84db9effa5f54c2f lean/TwoPeak.lean
++ lean -j 1 -o objects/TwoPeak.olean TwoPeak.lean
+'Balanced.Sites.Band.pentagon_endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.two_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 81ef3dba163f9d46c8447381199f3840b24f5b8153745142dd0e0f019ee6614c formal/ShortSplit.lean
++ lean -j 1 -o objects/ShortSplit.olean ShortSplit.lean
+'OddCycle.Frame.choose_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.split_two' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.split_short' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.combine' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 4069abf4304a603c168d2ef797578e71bf6f4f224fac7a8287d12cc1f9394fed lean/SmallGain.lean
++ lean -j 1 -o objects/SmallGain.olean SmallGain.lean
+'Balanced.Short.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Short.separation' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 0882485fa4bd7e72c0a530bae06d337628eb34d75ec3a6d6a905109a4b4fefc5 lean/SmallTable.lean
++ lean -j 1 -o objects/SmallTable.olean SmallTable.lean
+'Balanced.Short.certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+source eadcb6c2563b57026f13f5c9adcd986e90e9d62c8924c155557d8bd1bc241e85 lean/LastStep.lean
++ lean -j 1 -o objects/LastStep.olean LastStep.lean
+'Balanced.Sites.Band.last_step' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d53bac14d640e16aaa32b19af3a9be137d95be7b6f6de27ccefa6e360b94eb17 lean/SmallPeak.lean
++ lean -j 1 -o objects/SmallPeak.olean SmallPeak.lean
+'Balanced.Short.half' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.small_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.small_peak_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+source f28d314bdce60c172506e72618ca71eb14a5b4c63b03e9b34ba2d1a7d636550c formal/OddComplements.lean
++ lean -j 1 -o objects/OddComplements.olean OddComplements.lean
+'OddCycle.split_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.max_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.mass_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.balanced_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.polygon_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.planar_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 1f7c810d6487de22bdf1703e36b71a9e78d20f44aa3ac192049b10a8f057dee6 lean/TomarTransfer.lean
++ lean -j 1 -o objects/TomarTransfer.olean TomarTransfer.lean
+'OddCycle.Tomar.planar_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.majorized_form' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.matrix_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.majorized_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.majorized_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 3e20338fa47a52d44ed93603b953fa3fe004ee4f897d0c87862f7fd1eacc9dc4 lean/TomarGraph.lean
++ lean -j 1 -o objects/TomarGraph.olean TomarGraph.lean
+'OddCycle.Tomar.edgeSum_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.planar_MAX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.majorized_graph' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.metric_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 2c20198f19b68e6adcf61313e811e3d3f91454fe53fda22e1f5eecc02bfcad6f majorization/src/Full.lean
++ lean -j 1 -DautoImplicit=false -DrelaxedAutoImplicit=false -DElab.async=false -DmaxHeartbeats=1600000 -o objects/Full.olean Full.lean
+'CapsetPaper.PartII.Maj.polygon_majorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.CAT0_iff_comparison_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_odd_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.comparison_odd_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+source e27d320b90cb9792b6b5effb2e1345d4a3e073f7d18af1a224e84ed7cef733fc lean/RigidityData.lean
++ lean -j 1 -o objects/RigidityData.olean RigidityData.lean
+'OddCycle.Tomar.Rigid.Arcs.quadratic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Arcs.complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 74157a0879f0f3b9ceb0ec1a2070f31e0bc7c91755c33f8bb936b56cb3e5f9ab lean/RigidityCap.lean
++ lean -j 1 -o objects/RigidityCap.olean RigidityCap.lean
+'Balanced.Rigid.cap_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.cap_zero_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.cap_zero_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 41435b1443835dc1002100951c42e91524f13d8aa54903d939ca4c29866b69ec lean/RigidityExchange.lean
++ lean -j 1 -o objects/RigidityExchange.olean RigidityExchange.lean
+'Balanced.Rigid.mixed_identity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.cap_structure' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 7dfd7741460ee8d540814dead337898faffeb47e895cf79730cc304adc2d9db7 lean/RigiditySplit.lean
++ lean -j 1 -o objects/RigiditySplit.olean RigiditySplit.lean
+'Balanced.Rigid.far_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.rigid_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+source be0aea52aeb5e47533ceda1eaeb2a943431944c99ce84581775c9f6140229bc1 lean/RigidityCycle.lean
++ lean -j 1 -o objects/RigidityCycle.olean RigidityCycle.lean
+'OddCycle.Tomar.Rigid.uniform_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.hard_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.majorant_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.majorized_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+source c637224d2b1d23c1033873cd3eeb670bcef06d0b144e341b6ef28855373cc01f lean/RigidityScalar.lean
++ lean -j 1 -o objects/RigidityScalar.olean RigidityScalar.lean
+'OddCycle.Tomar.Rigid.extremal_lengths' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.best_classes' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d61e97a546bf1ba8cc735fdaec3a79f946d672c0f4dcdae19bb6a1b1c580ad15 lean/RigidityMass.lean
++ lean -j 1 -o objects/RigidityMass.olean RigidityMass.lean
+'OddCycle.Tomar.Rigid.Arcs.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.maximizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 61493bddebf83495711059f219331144f05349de896bd886e49b8cd563589057 lean/Rigidity.lean
++ lean -j 1 -o objects/Rigidity.olean Rigidity.lean
+'OddCycle.Tomar.majorized_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_equality_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 45df25399bee3f4ecc6a435d5450c25bc8b948b8ade8b6f1a653b83e025972bb lean/RigidityStrict.lean
++ lean -j 1 -o objects/RigidityStrict.olean RigidityStrict.lean
+'OddCycle.Tomar.cat0_injective_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_line_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 10826fb27cbcf58e09e780ae7162659cceefcf915614be0f26d037c5b5f58890 lean/CNComparison.lean
++ lean -j 1 -o objects/CNComparison.olean CNComparison.lean
+'Balanced.Single.inner_comparison' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.Comparison.ptolemy' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 3687a87089db9837a8b33385f3907faf9a0f92ac49d8115c5faae7ebbbb866e5 lean/SingleCone.lean
++ lean -j 1 -o objects/SingleCone.olean SingleCone.lean
+'Balanced.Single.cone' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.Test.signed' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 053c4d25b9591bbc2958c8252f0e0524dc76568b84517048c79c8e3a08b6e540 lean/SingleGain.lean
++ lean -j 1 -o objects/SingleGain.olean SingleGain.lean
+'Balanced.Single.gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.Certificate.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.Certificate.energy_nonneg' depends on axioms: [propext, Classical.choice, Quot.sound]
+source c936c70e8cd9351022b7154374f34bc7bc2c0431ef4de3597f8bcaefee453cb9 lean/SingleCAT0.lean
++ lean -j 1 -o objects/SingleCAT0.olean SingleCAT0.lean
+'Balanced.Single.comparison_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.cat0_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+source c279139acc95e2416c162884c56bf1cee6562d45795a1b140d1d505e355dedea lean/RigidityExample.lean
++ lean -j 1 -o objects/RigidityExample.olean RigidityExample.lean
+'OddCycle.Tomar.Triangle.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.euclidean_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 00c8a3ecd69de75ee7be334e010f7711ee480e3fbd9a0e6184db6962c2c0b404 lean/SharpThreshold.lean
++ lean -j 1 -o objects/SharpThreshold.olean SharpThreshold.lean
+'Balanced.Single.threshold_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.sufficient' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.necessary' depends on axioms: [propext, Classical.choice, Quot.sound]
+source a820def25f6c5d6978d72156ce63e4e22eb4cea8f42b0a1278174def2ce137d6 lean/SingleAngle.lean
++ lean -j 1 -o objects/SingleAngle.olean SingleAngle.lean
+'Balanced.Single.angular_certificate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.angular_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.angular_scores' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 2d6965a8c4382955290488baa5dd07c3aa9857b6453d59d22afa83b97920335b lean/SpikeEnergy.lean
++ lean -j 1 -o objects/SpikeEnergy.olean SpikeEnergy.lean
+'Balanced.Single.spike_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 0c2cb84ba4d37349016e957abbbcff1cb8f47454c6ce32b06d842b3d594c494e lean/SpikeRay.lean
++ lean -j 1 -o objects/SpikeRay.olean SpikeRay.lean
+'Balanced.Single.ray_angle' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.ray_order' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.ray_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 3182e5792760972e89ed91428493f2070ae65f63b70542540f510a732fb110c4 lean/SpikeBoundary.lean
++ lean -j 1 -o objects/SpikeBoundary.olean SpikeBoundary.lean
+'OddCycle.Spike.four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 7772fb13f0542a331828f3cef29bbb2c39f9ab65ec37b1390e160d619d4c13d8 lean/SpikePolygon.lean
++ lean -j 1 -o objects/SpikePolygon.olean SpikePolygon.lean
+'OddCycle.Spike.counter' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.units' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 2a62a28258986ebf74df3a4231e2e666b870e91a37518cd86d5bc6ad4788da4b lean/SharpSplit.lean
++ lean -j 1 -o objects/SharpSplit.olean SharpSplit.lean
+'OddCycle.Spike.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.sharp' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.sharp_prescribed_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 5f3d550c1745691b920b6f3e9160d0de4f3921282748f8ec05f32d69a9edae11 lean/SharpExample.lean
++ lean -j 1 -o objects/SharpExample.olean SharpExample.lean
+'OddCycle.Spike.pentagon_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.right_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+source a3c66d17bd1c9ef53d49ca3a4811e9a0853d77cab702998fb35b55d9e72ca431 formal/Triangle15.lean
++ lean -j 1 -o objects/Triangle15.olean Triangle15.lean
+'OddCycle.Triangle15.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Triangle15.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Triangle15.conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+source f4fa098b710cb6231fe397898537529edb0413cf71c963d3c98d2504330fb634 lean/FixedScalar.lean
++ lean -j 1 -o objects/FixedScalar.olean FixedScalar.lean
+'Balanced.Fixed.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.contact_distances' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.cutoff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.aux_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 0841d37602210c6943ed9eb3c5fba08fdd5b1ec00626d02e12a1eccb6667cfca lean/FixedPentagon.lean
++ lean -j 1 -o objects/FixedPentagon.olean FixedPentagon.lean
+'Balanced.Fixed.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+source d4c00995c27e98b9ce31c67ad7c2f031c1c66cc73be7106b495102203675dc52 lean/FixedEight.lean
++ lean -j 1 -o objects/FixedEight.olean FixedEight.lean
+'Balanced.Fixed.row_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+source b35b009cc55d5a7fad6760838cf8e826dd5fb772aa7770e1f72a21db18717887 lean/DeepMetric.lean
++ lean -j 1 -o objects/DeepMetric.olean DeepMetric.lean
+'Balanced.Deep.arithmetic' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.potential_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.deep_gain' depends on axioms: [propext, Classical.choice, Quot.sound]
+source b877151a8194fd60943225c462d07ba4201a25329e71e18c0687a87c78c2de26 lean/DeepScalar.lean
++ lean -j 1 -o objects/DeepScalar.olean DeepScalar.lean
+'Balanced.Deep.angle_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.interpolate' depends on axioms: [propext, Classical.choice, Quot.sound]
+source af231c75272ab677897efc27e85e7e032233b02681d38f7cdf9820bdd16e8440 lean/DeepTube.lean
++ lean -j 1 -o objects/DeepTube.olean DeepTube.lean
+'Balanced.Deep.Tube.segment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.Tube.low' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.Tube.high' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 9f5eec3972fab5678964705d974c9c8b20be74570562555ccf427c7095f0ce1f lean/DeepCharge.lean
++ lean -j 1 -o objects/DeepCharge.olean DeepCharge.lean
+'Balanced.Deep.Tube.test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.Tube.charge' depends on axioms: [propext, Classical.choice, Quot.sound]
+source fa3ae035e0b106431936c8edcba3211f3d4b33354bca725d51cd7894a627b677 lean/DeepPeak.lean
++ lean -j 1 -o objects/DeepPeak.olean DeepPeak.lean
+'Balanced.Deep.length_halves' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.quantitative_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.quantitative_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+source bc538353993e799df7370da3891dff081f2c0cdac1a4a5778d2ec28ddf2a4c17 lean/DeepStrip.lean
++ lean -j 1 -o objects/DeepStrip.olean DeepStrip.lean
+'Balanced.Deep.linear_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.quarter_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 28314cc56dc2565f5308558fc97fc1949fd4793ddebbffca34d3d77cc0629d1c lean/FixedPeak.lean
++ lean -j 1 -o objects/FixedPeak.olean FixedPeak.lean
+'Balanced.Fixed.long_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.dimensional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.strongest' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 2a069ebc3173dd0657614861f185c90eab330fa327a6cb4159ef3c07bdb6a62a lean/DeepExample.lean
++ lean -j 1 -o objects/DeepExample.olean DeepExample.lean
+'OddCycle.Depth.triangle_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.triangle_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.triangle_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 75d79c5c55fec520eb37a14e24090987ab7f7c93ab60054b44e5ea3fa92b828b lean/FixedFailure.lean
++ lean -j 1 -o objects/FixedFailure.olean FixedFailure.lean
+'OddCycle.Depth.many_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.two_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.fixed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+source a97e13021f79bb62c24a059bdaa2633af26e7724829d8644d85ec45437d2fcde lean/FixedDepth.lean
++ lean -j 1 -o objects/FixedDepth.olean FixedDepth.lean
+'OddCycle.Depth.fixed_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.pentagon_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.many_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 68618d1fce39657cb14e72aeb90a84589d89c14cb3a688d106a754b0fb636bbd lean/SharpDepth.lean
++ lean -j 1 -o objects/SharpDepth.olean SharpDepth.lean
+'OddCycle.Depth.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.sharp_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.sign_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+source ad7251ea1eb835ef3e435b199d18d5f406dceef841b0a5327f898fff6920bc32 lean/DeepCAT0.lean
++ lean -j 1 -o objects/DeepCAT0.olean DeepCAT0.lean
+'Balanced.Deep.cat0_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.cat0_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+source f2ccc290864b85295e4b9a4c950dcb77890f3875de50cda0a95e173b2ddff7d1 lean/Stability.lean
++ lean -j 1 -o objects/Stability.olean Stability.lean
+'OddCycle.Stability.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.short_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.long_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+source b5a3a7bda2daab5bcfbf00037e6b55952b92951660c0c2fbf7d53bc7d78951b8 lean/Sites.lean
++ lean -j 1 -o objects/Sites.olean Sites.lean
+source 28d336cfa1f6b91dcfd4eed5598144fd93c1067d85a9acff3d7732264d0ae72c lean/SitePlane.lean
++ lean -j 1 -o objects/SitePlane.olean SitePlane.lean
+source 822399dd8f5bcaa7080f7089c9fad9a6a188f7467a147e86fbe1f7fad3e0186b lean/SharpLaw.lean
++ lean -j 1 -o objects/SharpLaw.olean SharpLaw.lean
+'OddCycle.Stability.planar_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+source c9a2ee1236f313745dcd813dfc8a6ab056be3fad43d552e06b29114bda955d81 lean/ThreeBlocks.lean
++ lean -j 1 -o objects/ThreeBlocks.olean ThreeBlocks.lean
+'OddCycle.Stability.three_block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+source ea175761b6f8aac547cb979d8dd5686ae1d568a04306512951fffc4353cd7af9 lean/ArcProfile.lean
++ lean -j 1 -o objects/ArcProfile.olean ArcProfile.lean
+'OddCycle.Stability.profile_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+source 93d91e826a8d7b5a908c6a123eefa9a16c434b831aa74c8a90fa0cdb57bf9a21 lean/ArcAttainment.lean
++ lean -j 1 -o objects/ArcAttainment.olean ArcAttainment.lean
+'OddCycle.Stability.profile_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+source cf33d80e7b8cd0c7ff79b4168f1ea711d0c78b0742e43a62f694c406225b3ee5 lean/ArcRotation.lean
++ lean -j 1 -o objects/ArcRotation.olean ArcRotation.lean
+'OddCycle.Stability.aligned_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+source a9dd83ab100c94873086c0967911a73f6a7f528005d8fb7bc003f7e202aa2e86 lean/ExactBlocks.lean
++ lean -j 1 -o objects/ExactBlocks.olean ExactBlocks.lean
+'OddCycle.Stability.exact_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+source df6ec45e8568a68f914b0fafa21cec9848d432cfd5ec0d437d75969bb2adc32c CheckPaper.lean
++ lean -j 1 -o objects/CheckPaper.olean CheckPaper.lean
+'Balanced.Deep.cat0_axis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.cat0_strip' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.quantitative_energy' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.quantitative_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.quarter_peak' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Deep.strip_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.aux_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.contact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.cutoff_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.endpoint' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.long_bounds' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.pentagon' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.row_eight' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Fixed.strongest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.cap_loss' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.cap_zero_end' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.cap_zero_start' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.far_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Rigid.rigid_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.cat0_test' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.Single.comparison_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.sixty' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Balanced.split_theorem' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.Geom.CAT0_iff_comparison_proof' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CapsetPaper.PartII.Maj.polygon_majorization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.envelope' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.fixed_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.fixed_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.many_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.many_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.pentagon_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.sharp_depth' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.sign_threshold' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.triangle_boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.triangle_data' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.triangle_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Depth.two_failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.failure' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.right_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Spike.sharp_prescribed_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.Weights.lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.Weights.metric' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.Weights.planar' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.Weights.range' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.Weights.squares' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.Weights.upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.across' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.aligned_minimal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.block_capacity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.changeover_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.envelope_eq' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.exact_blocks' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.feasible.curve' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.fits_aligned' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.homogeneous' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.long_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.long_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.long_pair' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.long_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.model_of_points' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.nearest' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.parametrization' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.perturbation' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.planar_lower' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.plateau_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.profile_attained' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.profile_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.realize' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.short_error' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.short_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.symmetric_model' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.three_block_upper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Stability.wrong_shift' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.deficit' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.maximizers' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.scale' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.Extremal.value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.majorant_exact' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Rigid.majorized_arcs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.Triangle.extremal' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_equality_criterion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_injective_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_line_strict' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_normalized' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_odd_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.cat0_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.comparison_odd_complement' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.euclidean_attainment' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.majorized_rigidity' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.metric_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Tomar.planar_MAX' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Triangle15.boundary' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Triangle15.conclusion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.Triangle15.exceptional' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.balanced_split' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.mass_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.max_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.planar_witness' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.polygon_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'OddCycle.split_all' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS 43 missing Mathlib imports, 138 proof modules + joint import, 376 axiom reports, 0 port linter warnings. Source hashes stable.
+PASS 103 distinct headline declarations rechecked together.
+UTC 2026-12-16T15:28:40.789740+00:00

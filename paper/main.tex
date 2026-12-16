@@ -1,0 +1,511 @@
+% Mack Grenfell. The manuscript sources are licensed under CC BY 4.0.
+% https://creativecommons.org/licenses/by/4.0/  Excludes code and third-party material.
+\documentclass[11pt]{article}
+\usepackage[paperwidth=595bp,paperheight=842bp,left=69bp,right=69bp,top=68bp,bottom=68bp,headheight=15pt,headsep=19pt]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage[sc]{mathpazo}
+\usepackage{microtype}
+\usepackage{amsmath,amssymb,amsthm,graphicx,xcolor,booktabs,tikz,hyperref}
+\definecolor{clay}{HTML}{A5491B}
+\definecolor{ocean}{HTML}{325FA1}
+\definecolor{rulecol}{HTML}{ABBFC0}
+\renewcommand{\sfdefault}{lmss}
+\pdfinfoomitdate=1
+\pdftrailerid{}
+\pdfsuppressptexinfo=15
+\definecolor{sea}{HTML}{05665E}
+\definecolor{ink}{HTML}{182B36}
+\definecolor{mute}{HTML}{42616C}
+\hypersetup{colorlinks=true,linkcolor=sea,citecolor=sea,urlcolor=sea,pdftitle={Odd cycle complements in CAT(0) spaces},pdfauthor={Mack Grenfell},pdfsubject={Sharp distance bounds, equality and stability}}
+\pagestyle{myheadings}
+\markright{\normalfont\footnotesize\sffamily\color{mute}Odd cycle complements in CAT(0) spaces\hfill 16 December 2026\qquad}
+\newtheorem{theorem}{Theorem}
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{prop}[theorem]{Proposition}
+\newtheorem{cor}[theorem]{Corollary}
+\newcommand{\R}{\mathbb R}
+\newcommand{\E}{\mathbb E}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\CAT}{\mathrm{CAT}(0)}
+\newcommand{\bal}{\mathcal B}
+\newcommand{\G}{\mathcal G}
+\newcommand{\dd}{\,\mathrm d}
+\newcommand{\poly}{\mathcal H_m}
+\newcommand{\smhead}[1]{\par\smallskip\noindent\textbf{#1}\enspace}
+\newcommand{\refnamelean}[1]{\texttt{\small #1}}
+\setlength{\parindent}{1.2em}
+\linespread{1.05}\raggedbottom
+\setlength{\emergencystretch}{1.5em}
+\begin{document}\color{ink}
+\thispagestyle{plain}
+\begingroup\setlength{\parindent}{0pt}
+{\fontsize{23}{27}\selectfont\bfseries Odd cycle complements in CAT(0) spaces\par}
+\vspace{5pt}
+{\color{sea}\large The sharp distance bound, equality and stability\par}
+\vspace{6pt}
+{\sffamily Mack Grenfell\hfill{\color{mute}\small 16 December 2026}\par}
+\endgroup\vspace{10pt}
+\noindent
+\begingroup\small\textbf{Abstract.}
+For a cyclic list of $2m+1$ points in a CAT(0) space, $m\ge2$, we bound
+the sum of nonconsecutive distances by a sharp multiple of twice the
+maximum mean distance under independent sampling from a common law.
+This proves the geometric part of Tomar's odd-cycle complement conjecture.
+A moment estimate on edge triples and a comparison at one extreme vertex
+prove his balanced-split conjecture. Nonconstant equality cases have two
+constant blocks and a singleton. We find the exact stability law at small
+deficit and describe nearly worst lists across the transition to four
+sites. On at most three sites we give the full law for $m\ge5$.
+Lean proofs cover the nonnegative split, CAT(0) bound, equality and exact
+stability on fixed blocks of sizes $m,m,1$. The tensor rank consequence is
+conditional on the spectral and matrix multiplication inputs of
+Section~\ref{sec:spectral}.\par\endgroup
+\section{The sharp inequality}
+\begingroup\setlength{\abovedisplayskip}{7pt}\setlength{\belowdisplayskip}{7pt}
+Let $m\ge2$, $n=2m+1$, and index a list $x$ in a metric space by $\mathbb Z/n$. Write $d_{ij}=d(x_i,x_j)$ and set
+\[
+ S=\sum_i d_{i,i+1},\qquad D=\sum_{i<j}d_{ij},\qquad E=D-S.
+\]
+Thus $E$ counts every edge of $\overline{C_n}$ once. For a probability vector $\lambda$ on the indices define
+\[
+ Q_d(\lambda)=2\sum_{i,j}\lambda_i\lambda_jd_{ij},\qquad
+ C(d)=\max_\lambda Q_d(\lambda),\qquad
+ L_m=\frac{(m-1)(2m+3)^2}{4(m+1)} .
+\]
+Put $\mu=(m+1)/(2m+3)$ and $\nu=1/(2m+3)$. Let $\lambda^{(k)}$ have value $\nu$ at index $k$ and $\mu/m$ at every other index.
+
+\begin{theorem}\label{th:main}
+For every list in a CAT(0) space there is an index $k$ such that
+\begin{equation}\label{eq:bound}
+      E\le L_m Q_d(\lambda^{(k)})\le L_m C(d).
+\end{equation}
+If $C(d)=s>0$, equality $E=L_m s$ holds precisely when, after a cyclic shift, the list consists of $m$ copies of $A$, $m$ copies of $B$ and one $Z$, with
+\begin{equation}\label{eq:triangle}
+ d(A,B)=a=\frac{(2m+1)(2m+3)}{4(m+1)^2}s,\qquad
+ d(A,Z)=d(B,Z)=b=\frac{2m+3}{4(m+1)}s .
+\end{equation}
+At equality exactly the measures with class masses $\mu,\mu,\nu$ maximize $Q_d$. The plane suffices for attainment.
+\end{theorem}
+
+\endgroup
+\input{extremal}
+
+In particular $E<L_m C(d)$ for injective lists and for nonconstant
+lists on a line. A list with $C(d)=0$ is constant. Repetitions count
+with multiplicity.
+
+\smhead{What happens near equality?}
+Normalize $C(d)=1$. For deficits $\delta=L_m-E$ with
+$m\delta\le10^{-4}$ and $64(m^2-1)\delta\le1$,
+the largest entrywise error after the best cyclic shift of the
+equality array has sharp bound
+\[
+              \sqrt{\frac{m+1}{m-1}\,\delta}+\frac{\delta}{m-1}.
+\]
+The sharp example deforms the triangle. How long this formula stays
+sharp depends on what the list is allowed to do. For a deficit budget
+$t$, take the worst error among lists with $\delta\le t$. The table
+gives the endpoint of the initial formula as $m$ grows, with
+$\lambda_*=(9-2\sqrt6)^2/64$.
+\begin{center}\small
+\begin{tabular}{@{}lll@{}}
+\toprule
+Allowed lists & Endpoint & What changes there\\\midrule
+All CAT(0) lists & $t_m\sim\lambda_*/m^2$ & Four sites improve the limiting bound\\
+At most three sites & $g_m\sim1/(4m)$ & The error jumps as block sizes change\\
+Fixed blocks of sizes $m,m,1$ & $t_0\to1/4$ & Two sites coincide\\
+\bottomrule
+\end{tabular}
+\end{center}
+Theorem~\ref{th:stability} gives the transition for unrestricted lists.
+Theorem~\ref{th:shape} shows which vertex moves. To first order it is
+the end of one long block next to the singleton.
+
+\smhead{Source of the problem.}
+Tomar \cite[pp.~55--57, Conjectures 10.3 and 10.6]{tomar} proposed
+the constant and the polygon strategy. His Lemma~8.9 and
+Proposition~8.10 identify the optimal three-class grouping and his
+Theorems~8.6 and~8.12 prove the geometric estimate for all Ptolemaic
+pseudometrics when $2\le m\le7$. Anand \cite[Theorems~1.1 and~1.2]{anand}
+had already settled the pentagon bound. Wang, Cao, Li and Gao
+\cite[Theorems~11, 13 and Proposition~18]{wang} treat ordinary odd
+cycles, including rigidity. At five vertices, $i\mapsto2i$ identifies
+the cycle with its complement, and their alternating classes give
+exactly the two constant blocks in \eqref{eq:triangle}. For larger
+sizes the graphs differ.
+
+Combining the all-pairs perimeter bound
+of Dumitrescu \cite[Theorems~2 and~5]{dumitrescu} with uniform sampling, as
+in Tomar's Proposition~8.11(b), leaves a gap of $(m-1)/(2m(m+1))$ in the
+normalized estimate. We close that gap, classify equality and
+determine its stability.
+
+\smhead{How to read the proof.}
+Sections~\ref{sec:collapse}--\ref{sec:radial} prove the finite
+balanced-split result. The estimates stated in Tomar's (27) follow
+in Sections~\ref{sec:collapse} and~\ref{sec:anglelocal}. The
+CAT(0) transfer and equality are in Section~\ref{sec:equality}.
+Sections~\ref{sec:stability} and~\ref{sec:transition} address stability.
+Section~\ref{sec:sites} solves the three-site problem for $m\ge5$
+with arbitrary orders and multiplicities.
+Section~\ref{sec:sharp} gives sharp tests when a split is prescribed.
+The last two sections specify the external inputs and the scope of
+formal verification.
+
+\smhead{The score.}
+We seek a vertex with
+\[
+ F_k=m^2 S-D-(m-1)R_k\ge0,\qquad R_k=\sum_j d_{kj}.
+\]
+Indeed direct expansion gives Tomar's identities
+\begin{equation}\label{eq:score}
+ F_k=m^2\big[L_m Q_d(\lambda^{(k)})-E\big],\qquad
+ \sum_k F_k=nm^2 S-(4m-1)D.
+\end{equation}
+For a planar polygon, averaging already works outside the class
+\begin{equation}\label{eq:hard}
+            \poly=\{nm^2 S<(4m-1)D\}.
+\end{equation}
+Inside $\poly$ the inequality says the polygon spends little of its length turning on short index intervals. We quantify this using a distribution on pairs of edges with density $1-T_i\cdot T_j$, where $T_i$ is the unit tangent. A related distribution on triples detects transverse variation. Together these estimates give a long projection relative to the width. A cut at the median projected vertex selects the far block. Increasing coefficients let us estimate a whole path up to a deepest vertex, wherever that vertex falls in the block.
+
+
+\section{Balanced collapse in finite form}\label{sec:collapse}
+
+A planar list is in \emph{boundary order} if every open half-plane picks out a cyclic interval, allowing the whole list and the empty interval. This includes convex polygons with repeated vertices and the traversal of a segment in both directions. In particular every linear projection has two monotone arcs between a minimum and a maximum. Indeed a strict reversal on either arc would give a level between the reversed values with disconnected upper set. Consequently the variation of a projection equals twice its range.
+
+Write a split in cyclic order as
+\[
+       f_1,\ldots,f_m,\quad u=q_0,q_1,\ldots,q_m=v .
+\]
+The first list is the far block, and the second is the cap. Set $U(p)=|p-u|$, $V(p)=|p-v|$, $H=U-V$, and $\beta=(m-1)/m$. Put $I=\{j:H(f_j)\le0\}$ and $J=\{1,\ldots,m\}\setminus I$. The tie convention matters when vertices coincide. On the $i$th far edge, $1\le i<m$, let $\ell_i=|f_{i+1}-f_i|$, $\Delta U_i=U(f_{i+1})-U(f_i)$, and likewise for $V,H$. Use $a=i$, $b=m-i$, $w_i=ab$ in formulas confined to that edge. Define
+\begin{align}
+ C_{\rm far}&=m^2\left(V(f_1)+\sum_i\ell_i+U(f_m)\right)
+       -m\sum_j (U(f_j)+V(f_j))-\sum_{j<k}|f_j-f_k|,\notag\\
+ \bal&= C_{\rm far}-\beta\sum_{j\in I,k\in J}|H(f_j)-H(f_k)|,\label{eq:bal}\\
+ G_i&=(m^2-w_i)\ell_i+m(a\Delta U_i-b\Delta V_i)
+                    -\beta w_i|\Delta H_i|,\qquad \G=\sum_iG_i .\label{eq:gain}
+\end{align}
+Here $C_{\rm far}$ is unrelated to the normalization $C(d)$. We prove a stronger form of the balanced-split conjecture.
+
+\begin{theorem}\label{th:split}
+Every boundary-ordered planar list in $\poly$ has a split with
+\begin{equation}\label{eq:positive}
+             \G\ge\frac1{100}\sum_{i=1}^{m-1} w_i\ell_i .
+\end{equation} For every split one has
+\begin{equation}\label{eq:chain}
+   \max(F_u,F_v)\ \ge\ \frac{|I|}{m}F_u+\frac{|J|}{m}F_v\
+                  \ge\ \bal\ \ge\ \G .
+\end{equation}
+The finite quantity $\bal$ agrees with Tomar's $E_{\rm bal}$.
+\end{theorem}
+Here $F_u$ denotes the score of the specified occurrence $q_0$ and likewise $F_v$ that of $q_m$. We prove the inequalities first. The split will be constructed in Sections~\ref{sec:concentration} and~\ref{sec:radial}.
+
+\begin{lemma}\label{lem:collapse}
+Let $F_e^j$ be the score of $e=u,v$ after replacing all far vertices by $f_j$. Put $Q_j=F_u^j$ for $j\in I$ and $Q_j=F_v^j$ for $j\in J$. Then
+\begin{equation}\label{eq:mixture}
+ \frac{|I|}{m}F_u+\frac{|J|}{m}F_v=\bal+\frac1m\sum_j Q_j .
+\end{equation}
+For $j\in I$ one has
+\begin{equation}\label{eq:cap}
+       Q_j\ge \sum_{i=0}^{m-1}\frac{i^2(m-i)^2}{2m^2}|q_i-q_{i+1}|.
+\end{equation}
+For $j\in J$ the same estimate holds with the cap in reverse order.
+\end{lemma}
+
+\begin{proof}
+Averaging a collapse cancels all mixed cap--far terms, leaving $F_e-m^{-1}\sum_j F_e^j=C_{\rm far}$. Moreover $D_j=F_u^j-F_v^j$ is a constant independent of $j$ minus $m(m-1)H(f_j)$. Passing from the selected $Q_j$ to the fixed mixture adds $m^{-2}\sum_{j\in I,k\in J}(D_k-D_j)$ to the average. This gives \eqref{eq:mixture}.
+
+Take $j\in I$, write $f=f_j$, $r=|f-v|\ge |f-u|$, and clip the second distance at $r$ by setting $B(x)=\max(r,|x-f|)$. Direct expansion gives
+\[
+ Q_j=m^2\left(\sum_{i=0}^{m-1}|q_i-q_{i+1}|+r\right)
+   -m\sum_{h=1}^m(|q_h-u|+|q_h-f|)
+   -\sum_{1\le h<k\le m}|q_h-q_k|.
+\]
+Bound the last sum by path lengths and replace $|q_h-f|$ by $B(q_h)$. On the edge from $x=q_i$ to $y=q_{i+1}$ let $L=|x-y|$, $p=|y-u|-|x-u|$ and $q=B(x)-B(y)$. Since $B(v)=r$, telescoping leaves the lower bound
+\[
+             (m^2-i(m-i))L-m\big((m-i)p+i q\big)
+\]
+per edge. We have $p_+^2+q_+^2\le L^2$, where $t_+=\max(t,0)$. Only the case $p,q>0$ needs proof. Move $y$ along $[u,y]$ to $y'$ at distance $|x-u|$ from $u$. Then $B(y')\le B(y)$ by convexity and $B(u)=r$, so $q\le |x-y'|$. Expansion about $u$ gives $|x-y'|^2+p^2\le |x-y|^2$. Thus Cauchy--Schwarz bounds $(m-i)p+i q$ by $\sqrt{m^2-2w_i}\,L$, now writing $w_i=i(m-i)$ also at $i=0$. The difference of the squares of $m^2-w_i$ and $m\sqrt{m^2-2w_i}$ is $w_i^2$, and their sum is at most $2m^2$. This proves \eqref{eq:cap}. Reverse the cap for the other case.
+\end{proof}
+
+Every far edge is traversed by $w_i$ unordered pairs and by at most that many pairs from $I\times J$. The triangle inequality for distances and for the increments of $H$ therefore yields
+\begin{equation}\label{eq:loss}
+ \bal-\G\ \ge\ \beta\left(\sum_i w_i|\Delta H_i|
+                       -\sum_{j\in I,k\in J}|H(f_j)-H(f_k)|\right)\ \ge\ 0 .
+\end{equation}
+Together with the lemma this proves \eqref{eq:chain}. Neither this comparison nor the collapse calculation requires an angle or a choice of orientation of an intersecting quadrilateral.
+
+\smhead{The line integral.}
+Parametrize unoriented lines by a unit normal $(\cos\theta,\sin\theta)$ with $0\le\theta<\pi$ and signed offset $t$, with measure $\dd t\dd\theta$. Lines separating two points have measure twice their distance. Give the distinguished cap vertex mass $m$ and the others mass one, for total mass $3m$. Almost every line cutting the polygon crosses two boundary edges, including multiplicity for a degenerate segment. The contribution to $2F_e$ is therefore $2m^2-h(3m-h)=(h-m)(h-2m)$ for mass $h$ on one side. Lines missing the polygon contribute zero. The same computation applies after any collapse since repeating one far vertex preserves boundary order.
+
+Lines separating no far pair make zero contribution to the difference between the original score and its collapse average. If only the far block is split and $j$ far vertices are on the side without the cap, the collapsed contribution vanishes, leaving $(m-j)(2m-j)$. If both blocks split, the far mass on one side changes from $j$ to a random variable in $\{0,m\}$ of mean $j$. The variance is $j(m-j)$, so the difference is $-j(m-j)$. Lines through vertices have measure zero. These are precisely Tomar's two integrands, proving $C_{\rm far}=I_{\rm Tomar}/2$. The penalty in \eqref{eq:bal} agrees term by term with his because $H\le0$ on $I$ and $H>0$ on $J$.
+
+\section{Concentration of the edge directions}\label{sec:concentration}
+
+Scale $S$ to one, possible in $\poly$. For this section only, use $\ell_j$ for the length of the $j$th edge of the entire cycle. Write $x_{j+1}-x_j=\ell_j T_j$, choosing any unit $T_j$ when $\ell_j=0$. Use the probability law $\mathbb P(j)=\ell_j$. Its mean direction vanishes. The second moment
+\[
+       M_0=\E TT^\top
+\]
+has trace one. Its eigenvalues are $1-\eta,\eta$ with $0\le\eta\le1/2$. The next estimate uses only the closed path and the strict inequality defining $\poly$.
+
+\begin{lemma}\label{lem:moment}
+For a polygon in $\poly$,
+\begin{equation}\label{eq:moment}
+ d_0:=\det M_0=\eta(1-\eta)
+    < h_m:=\frac{2(2m-1)}{8m^2-2m+1}.
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+For two indices let $s_{ij}$ be their shorter cyclic separation and put
+\[
+ K_{ij}=1-T_i\cdot T_j,\quad
+ w_{ij}=\ell_i\ell_j K_{ij},\quad
+ \delta_{ij}=n/2-s_{ij}.
+\]
+The nonnegative array $w$ has both marginals equal to $\ell$. For any path of $k\le m$ successive edges let $L$ denote its length and $l$ the distance between its endpoints. The complementary path gives $L+l\le1$. Hence
+\[
+         L-l\ \ge\ L^2-l^2=\sum_{i,j\text{ in the path}}w_{ij}.
+\]
+Sum over all starts and $1\le k\le m$. Each unordered chord occurs once, including the sides. Two distinct edges of separation $s$ occur together in $\sum_{k=s+1}^m(k-s)=(m-s)(m+1-s)/2$ paths. The diagonal has zero weight. Since $\delta^2=(m-s)(m+1-s)+1/4$, this gives
+\begin{equation}\label{eq:pair}
+    \E_w\delta^2\le n^2/4-2D
+      <\frac{n(2m-1)}{4(4m-1)} .
+\end{equation}
+
+We now use three independent indices with law $\ell$. Weight their joint law by the nonnegative density $K_{ij}K_{jk}K_{ki}$. Integrating out $k$ leaves $K_{ij}B_{ij}$, where
+\[
+              B_{ij}=1+T_i^\top M_0 T_j .
+\]
+The total mass is $\E_w B=1-\tr M_0^3=3d_0$. On a circle the three shorter separations sum to at most $n$, by comparison with the three successive gaps. Thus $\delta_{ij}+\delta_{jk}+\delta_{ki}\ge n/2$. Integration and symmetry yield
+\begin{equation}\label{eq:triple}
+                   \E_w\delta B\ge nd_0/2 .
+\end{equation}
+Finally
+\[
+          \E_w B^2\le 1-2\tr M_0^3+\tr M_0^4=2d_0(1+d_0).
+\]
+Indeed, on expanding $(1-T_i\cdot T_j)(1+T_i^\top M_0 T_j)^2$, the discarded term is minus the squared norm of $\E[T\otimes M_0^{1/2}T\otimes M_0^{1/2}T]$. The other terms follow from independence and zero mean. If $d_0>0$, Cauchy--Schwarz applied to \eqref{eq:triple}, followed by \eqref{eq:pair}, gives $n(4m-1)d_0<2(2m-1)(1+d_0)$. This is \eqref{eq:moment}. The case $d_0=0$ is immediate.
+\end{proof}
+
+\subsection{The median split}
+
+Take principal axes with $T=(t,b)$, so that $\E b^2=\eta$ and $\E tb=0$. Translate the coordinate ranges to $[0,M]$ and $[0,W]$. The total variation identity gives
+\begin{equation}\label{eq:span}
+ U_0:=2M=\E|t|\ge 1-\eta,\qquad V_0:=2W=\E|b|\le\sqrt\eta,
+ \qquad U_0^2+V_0^2\le1 .
+\end{equation}
+In particular $M>0$. Choose the sign of the first coordinate so that its median $c$ is at most $M/2$. Select the $m$ largest first coordinates as a consecutive block, choosing ties at its ends. Indeed the vertices strictly above $c$ form an interval of length at most $m$ and those at or above $c$ a containing interval of length at least $m+1$. Any rightmost vertex $z$ is in the selected block. Its depth beyond the cut and its distance to the nearer horizontal support are
+\[
+ X=M-c\ge M/2,\qquad d_*=\min(y_z,W-y_z).
+\]
+Both cap endpoints have first coordinate at most $c$.
+
+\input{projection}
+
+We record a summation principle. On the part of the block leading to $z$, suppose $K_i$ are nonnegative and nondecreasing and $G_i\ge K_i g_i$. If every suffix ending at $z$ satisfies $\sum_{i=j}^{k-1}g_i\ge0$, where $z=f_k$, then
+\begin{equation}\label{eq:abel}
+ \sum_{i=1}^{k-1}G_i\ge\sum_{j=1}^{k-1}(K_j-K_{j-1})
+                         \sum_{i=j}^{k-1}g_i\ge0,\qquad K_0=0.
+\end{equation}
+The other part is treated in reverse order with $u,v$ interchanged. This leaves \eqref{eq:gain} unchanged under $i\leftrightarrow m-i$. Either part may be empty.
+
+\input{radial}
+
+\section{The local angle estimate}\label{sec:anglelocal}
+
+We give the integral form of the local calculation to relate the finite split to Tomar's Remark~10.5. On a nonconstant edge let $T$ denote its unit tangent and $P,Q$ the radial unit vectors from $u,v$ at a running point. Undefined directions at individual coincidences can be omitted. The functions $U,V,H$ are Lipschitz on the edge. In particular,
+\[
+       |\Delta H|\le\int |(P-Q)\cdot T|\dd l .
+\]
+Thus $G_i$ is bounded below by the integral of
+\begin{equation}\label{eq:inside}
+     m^2-w_i+m(aP-bQ)\cdot T-\beta w_i|(P-Q)\cdot T| .
+\end{equation}
+It is essential here to choose the sign inside the projection before estimating its norm.
+
+\begin{lemma}\label{lem:sixty}
+If the cap chord subtends an angle at most $\pi/3$ along a far edge wherever both radial vectors are defined, then $G_i\ge0$.
+\end{lemma}
+\begin{proof}
+Increase $\beta$ to one in the penalty. For $(P-Q)\cdot T\ge0$ the vector paired with $T$ is $a^2P-b^2Q$, with norm at most $a^2+b^2\le m^2-w_i$. In the other sign it is $A P-B Q$ with $A=a^2+2ab$, $B=b^2+2ab$. Directly
+\[
+       (m^2-w_i)^2-|A P-B Q|^2=AB(2P\cdot Q-1)\ge0.
+\]
+Cauchy--Schwarz proves the result. A constant edge contributes zero.
+\end{proof}
+
+The integral gives the second inequality of Tomar's (27). Indeed let $s=\sin(\angle(P,Q)/2)$. Then $m|aP-bQ|\le m^2-2w_i(1-s^2)$ by squaring, and $|P-Q|=2s$. Hence
+\[
+    G_i\ge w_i\int(1-2s^2-2\beta s)\dd l
+        \ge w_i\int(1-(2+2\beta)s)\dd l .
+\]
+Use \eqref{eq:chain} and $2+2\beta=(4m-2)/m$. The first integrand appeared in our preliminary note \cite{input}. The sharper result in Lemma~\ref{lem:sixty} uses the local sign calculation from the same project. Section~\ref{sec:sharp} determines the exact threshold.
+
+\section{Transfer and equality}\label{sec:equality}
+
+\begin{proof}[Proof of Theorem~\ref{th:main}]
+First consider a planar list in boundary order. If it lies outside $\poly$, \eqref{eq:score} gives a nonnegative score by summation. Otherwise Theorem~\ref{th:split} gives a nonnegative score at one of the two selected cap endpoints.
+
+For a list in a CAT(0) space, Reshetnyak's majorization theorem in the polygonal form of \cite[Proposition 10.4]{tomar} gives a boundary-ordered planar majorant with distances $d'_{ij}\ge d_{ij}$ and the same side lengths. Equivalently one may majorize the closed path of successive geodesic segments by a planar convex boundary and mark the corresponding sites. The boundary map into the space is nonexpanding. For every $k$,
+\begin{equation}\label{eq:majorant}
+ F_k(d)-F_k(d')=\sum_{i<j}
+ (1+(m-1)\mathbf1_{\{k\in\{i,j\}\}})(d'_{ij}-d_{ij})\ge0 .
+\end{equation}
+This proves \eqref{eq:bound}, including its specified probability vector.
+
+Suppose now $E=L_m s$ and $C(d)=s>0$. Every $F_k(d)\le0$ by \eqref{eq:score}. Some $F_k(d')\ge0$, so equality in \eqref{eq:majorant} forces \emph{every} distance to be unchanged. We can work with the planar majorant. Testing the uniform probability gives $D\le n^2s/4$, so
+\[
+ (4m-1)D-nm^2S=nm^2 E-(nm^2-4m+1)D
+           \ge\frac{n(m-1)}{4(m+1)}s>0 .
+\]
+Use the split of Theorem~\ref{th:split}. By \eqref{eq:chain} and \eqref{eq:mixture} all $Q_j$ vanish and $\bal=\G=0$. If both $I,J$ are nonempty, \eqref{eq:cap} in the two orientations makes every cap edge vanish. Then $u=v$, contradicting $J\ne\varnothing$. Hence only one class occurs, and all cap vertices except the chosen endpoint coincide.
+
+The cross sum in \eqref{eq:loss} is now empty. Consequently every $\Delta H_i=0$. Each gain is at least
+\[
+      (m^2-w_i-m|2i-m|)\ell_i=j(m+j)\ell_i,\qquad
+      j=\min(i,m-i),
+\]
+by the two distance inequalities. Since the sum is zero, all far vertices coincide. A cyclic shift gives two constant blocks of $m$ and a singleton.
+
+Let $a$ be the distance between the large blocks and $b,b'$ their distances to the singleton. Then
+\[
+  E=(m^2-1)a+(m-1)(b+b')=L_m Q(\mu,\mu,\nu),
+   \quad Q(X,Y,Z)=4(aXY+bXZ+b'YZ).
+\]
+Every class-mass triple is realized by a probability vector, so $(\mu,\mu,\nu)$ is an interior maximum of $Q$ on the simplex. Varying the first two coordinates in opposite directions gives $b=b'$. Varying the first and third then gives $\mu a=(2\mu-\nu)b$. The common potential, or direct substitution, gives $s=4\mu b$. These are precisely \eqref{eq:triangle}.
+
+Conversely those values give the exact identity
+\begin{equation}\label{eq:deficit}
+            s-Q(X,Y,Z)=a(X-Y)^2+(4b-a)(Z-\nu)^2,
+            \qquad X+Y+Z=1 .
+\end{equation}
+Both coefficients are positive. This proves sufficiency and the assertion about all maximizing measures. Since $0<a<2b$, a nondegenerate isosceles triangle realizes these distances. The proof concerns the three-point distance table and does not require its hull in the original space to be a Euclidean triangle.
+\end{proof}
+
+\input{stability}
+\input{multiplicities}
+\input{criteria}
+\newpage
+\section{The graph tensor consequence}\label{sec:spectral}
+
+For a graph $G$ and integer $q\ge2$, the graph tensor is the product of copies of the $q$-dimensional identity tensor, one on each edge, grouping the incident indices at each vertex. Write $\tau_k(G)$ for the logarithm to base $q$ of its asymptotic rank over $k$. Strassen duality and multiplicativity give the maximum of the sum of the wire prices on the edges, as in \cite[(18)]{tomar}.
+
+\begin{cor}\label{cor:tensor}
+Assume the price calculus, geodesic extension and curvature results (H1), (H5), (H6) of \cite[\S2.3]{tomar}, the scalar-extension input (H3) for finite fields, and the rectangular matrix multiplication lower bound in (H13) of \cite[\S8.1]{tomar}. Then over every such field $k$,
+\[
+      \tau_k(\overline{C_{2m+1}})=L_m=\frac{(n-3)(n+2)^2}{4(n+1)} .
+\]
+\end{cor}
+\begin{proof}
+For a spectral point normalized on the whole vertex set, the wire prices are distances in a CAT(0) space after identification of zero distances, by \cite[Section~2.2, Corollary~3.4 and Theorem~4.3]{euclidean}. Zhou's quadratic mass inequality \cite[Lemma~5.1]{zhou}, in the form of \cite[Theorem 8.3 and Appendix C]{tomar}, gives $C(d)\le1$. Apply Theorem~\ref{th:main}.
+
+For the reverse bound group the two consecutive $m$-blocks and the singleton into three parties. Ignoring internal wires leaves cross counts $x=m^2-1$, $y=z=m-1$. Grouping can only reduce rank. Since $1/x,1/y,1/z$ satisfy all strict triangle inequalities, the rectangular lower bound from \cite{matrix} in the precise form of \cite[p.~23, (H13)]{tomar} gives $(xy+yz+zx)^2/(4xyz)=L_m$. This is the attaining partition of \cite[Lemma~8.9 and Proposition~8.10]{tomar}.
+\end{proof}
+
+\section{Verification and attribution}\label{sec:verification}
+
+Tomar \cite{tomar} introduced the score and collapse strategy, stated
+the two inequalities in (27) without proof, gave the attaining partition
+and proposed the reduction through polygonal majorization. An earlier
+AI-assisted stage of this project \cite{input} developed the clipped
+collapse and mixture argument and the sufficient angle near
+$42.94^\circ$. Its Lean file contains the local $60^\circ$ calculation.
+The new split argument uses the determinant estimate on triples,
+the position of the median peak and Lemma~\ref{lem:radial}.
+
+The proofs use Lean 4.24.0 and Mathlib \texttt{f897ebcf72cd}.
+The majorization code adapts Tomar's Apache-licensed ancillary files
+at \texttt{9f03cecf86ec}.
+\begin{center}\small
+\begin{tabular}{lll}
+\toprule
+Result & File & Declaration (final component)\\ \midrule
+Nonnegative split &\texttt{OddComplements}&\texttt{split\_all}\\
+CAT(0) witness &\texttt{Full}&\texttt{cat0\_witness}\\
+Triangle comparison &\texttt{Full}&\texttt{comparison\_odd\_complement}\\
+Equality and measures &\texttt{Rigidity}&\texttt{cat0\_rigidity}\\
+Attainment &\texttt{RigidityExample}&\texttt{euclidean\_attainment}\\
+Prescribed angle &\texttt{SharpSplit}&\texttt{sharp\_prescribed\_split}\\
+Depth threshold at each size &\texttt{FixedDepth}&\texttt{fixed\_depth}\\
+Uniform depth coefficient &\texttt{SharpDepth}&\texttt{sharp\_depth}\\
+Two mass comparisons &\texttt{Stability}&\texttt{short\_transfer}, \texttt{long\_transfer}\\
+Three-block formula \eqref{eq:three} &\texttt{ExactBlocks}&\texttt{exact\_blocks}\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\newpage
+\smhead{Scope of the formal proofs.}
+Lean proves existence with $\G\ge0$ by separate estimates for short
+and long blocks. The uniform proof of \eqref{eq:positive}, the Crofton
+and integral translations, the examples distinguishing angle tests,
+the size-dependent coefficient in \eqref{eq:profile}, Theorems~\ref{th:stability}
+and~\ref{th:shape} and all of Section~\ref{sec:sites} are hand proofs.
+The two mass comparisons assume a homogeneous quadratic bound. For
+\eqref{eq:three}, Lean derives that bound from normalization, minimizes
+over cyclic shifts and constructs planar examples at every deficit
+budget. The conditional tensor application is outside the build.
+
+Lemma~\ref{lem:radial} uses boundary order for two diagonal intersections.
+The separate uniform depth estimate \texttt{Balanced.Deep.strip\_bound}
+allows the far points in any order under its stated strip hypotheses.
+
+\smhead{Computational checks.}
+The accompanying programs check the eight quartics in
+\eqref{eq:directional} with rational arithmetic and the finite
+estimates in Lemma~\ref{lem:local}. For the four-site construction
+they solve the mass optimization again using the realized distances
+and compare the resulting entries with \eqref{eq:shape}. For
+Section~\ref{sec:sites} they test all orders on three distinct sites
+other than the $m,m,1$ arcs for $3\le m\le6$, modulo renaming sites.
+The programs and the proof guide distinguish exact calculations
+from numerical tests.
+
+\smhead{AI disclosure.}
+This manuscript is primarily AI-generated. AI systems developed, wrote
+and internally reviewed the new arguments and formalizations. No external
+peer review is claimed.
+
+\smhead{Manuscript sources.}
+Mack Grenfell licenses the manuscript sources under
+\href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.
+This grant excludes code and third-party material.
+
+\begingroup\small
+\begin{thebibliography}{9}
+\raggedright\setlength{\itemsep}{4pt}
+\bibitem{anand}
+E. Anand,
+\href{https://arxiv.org/abs/2611.36285v1}{The asymptotic rank of the five-cycle tensor},
+arXiv:2611.36285v1, 2026.
+\bibitem{dumitrescu}
+A. Dumitrescu,
+\href{https://arxiv.org/abs/0912.3929v4}{Metric inequalities for polygons},
+arXiv:0912.3929v4, 2012.
+\bibitem{input}
+\emph{A wider angle bound for balanced collapse} and the subsequent
+\texttt{AngleBound.lean}, unpublished AI-assisted work from an earlier
+stage of this project, 16 December 2026.
+\bibitem{euclidean}
+OpenAI, with community contributions,
+\href{https://github.com/openai/math/tree/main/preprints/Euclidean-geometry-in-the-asymptotic-spectrum-of-tensors-November-24-2026}{Euclidean geometry in the asymptotic spectrum of tensors}, preprint, 2026.
+\bibitem{matrix}
+OpenAI, with community contributions,
+\href{https://github.com/openai/math/tree/main/preprints/The-matrix-multiplication-exponent-is-nine-fourths-November-24-2026}{The matrix multiplication exponent is nine fourths}, preprint, 2026.
+See also the \href{https://github.com/openai/math/tree/main/lean/OAI/LinearAlgebra/MatrixExponent/Rectangle}{rectangular formalization}.
+\bibitem{tomar}
+T.~S. Tomar, \href{https://hexagonmath.org/pdf/2612.00226v5}{Euclidean prices for tensors and graphs},
+Hexagon 2612.00226v5, 13 December 2026, especially Sections 8.1,
+8.3, 8.4, 10.2 and Appendix C.
+\href{https://github.com/tejasvi/euclidean-prices-tensors-graphs/tree/9f03cecf86ec89d913babc70d65d04c19db5d66b}{Ancillary code, v2.3}.
+\bibitem{wang}
+Z. Wang, Y. Cao, H. Li and X.-S. Gao,
+\href{https://arxiv.org/abs/2611.37796v1}{Three-block bounds for the asymptotic rank of weighted graph tensors},
+arXiv:2611.37796v1, 2026.
+\bibitem{zhou}
+H. Zhou, \href{https://arxiv.org/abs/2610.34273v3}{Asymptotic rank of weighted graph tensors via completely positive bounds},
+arXiv:2610.34273v3, 2026.
+\end{thebibliography}
+\endgroup
+\end{document}

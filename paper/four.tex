@@ -1,0 +1,33 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=348pt,y=348pt,line cap=round,line join=round,
+ every node/.style={font=\small,inner sep=1pt}]
+\coordinate (x) at (0,0);
+\coordinate (y) at (.110422572,.086063090);
+\coordinate (z) at (.314520137,.154624261);
+\coordinate (w) at (1,0);
+\coordinate (old) at (.5,.142828569);
+\fill[sea!4] (x)--(y)--(z)--(w)--cycle;
+\draw[rulecol,dashed,line width=.8pt] (x)--(old)--(w);
+\draw[sea!65,line width=.55pt] (x)--(z);
+\draw[mute!45,line width=.55pt] (y)--(w);
+\draw[ink,line width=1pt] (x)--node[below=4pt]{$1$}(w)
+  --node[sloped,midway,below=3pt]{$c$}(z)--(y);
+\draw[sea,line width=1.6pt] (x)--node[above left=3pt,text=sea]{$x$}(y);
+\draw[clay,->,line width=.8pt,shorten <=4pt,shorten >=5pt] (old) to[bend right=24] (z);
+\draw[clay!70,fill=white,line width=.85pt] (old) circle (2.6pt);
+\foreach \s/\col in {x/sea,y/sea,z/clay,w/ocean}{
+ \filldraw[draw=white,fill=\col,line width=.6pt] (\s) circle (3.3pt);
+}
+\node[below=4pt,text=sea,align=center] at (x) {$X$\\[-1pt]\footnotesize $m-1$ labels};
+\node[above left=3pt,text=sea] at (y) {$Y$};
+\node[above=5pt,text=clay] at (z) {$Z$};
+\node[above right=4pt,text=mute] at (old) {$Z_0$};
+\node[below=4pt,text=ocean,align=center] at (w) {$W$\\[-1pt]\footnotesize $m$ labels};
+\end{tikzpicture}
+\caption{A four-site example before normalization, drawn with
+$m=12$, $x=.14$ and $w=1/(2\kappa m)$. The dashed sides give the
+starting triangle $XZ_0W$. One label leaves $X$ for $Y$ and the
+singleton moves from $Z_0$ to $Z$.}
+\label{fig:four}
+\end{figure}

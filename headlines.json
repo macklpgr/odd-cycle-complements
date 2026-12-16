@@ -1,0 +1,175 @@
+{
+  "ArcAttainment": [
+    "OddCycle.Stability.plateau_model",
+    "OddCycle.Stability.symmetric_model",
+    "OddCycle.Stability.profile_attained"
+  ],
+  "ArcProfile": [
+    "OddCycle.Stability.changeover_eq",
+    "OddCycle.Stability.long_bound",
+    "OddCycle.Stability.feasible.curve",
+    "OddCycle.Stability.profile_upper"
+  ],
+  "ArcRotation": [
+    "OddCycle.Stability.fits_aligned",
+    "OddCycle.Stability.aligned_minimal",
+    "OddCycle.Stability.across",
+    "OddCycle.Stability.long_pair",
+    "OddCycle.Stability.wrong_shift"
+  ],
+  "DeepCAT0": [
+    "Balanced.Deep.cat0_axis",
+    "Balanced.Deep.cat0_strip"
+  ],
+  "DeepExample": [
+    "OddCycle.Depth.triangle_boundary",
+    "OddCycle.Depth.triangle_data",
+    "OddCycle.Depth.triangle_formula"
+  ],
+  "DeepPeak": [
+    "Balanced.Deep.quantitative_energy",
+    "Balanced.Deep.quantitative_peak"
+  ],
+  "DeepStrip": [
+    "Balanced.Deep.quarter_peak",
+    "Balanced.Deep.strip_bound"
+  ],
+  "ExactBlocks": [
+    "OddCycle.Stability.envelope_eq",
+    "OddCycle.Stability.exact_blocks"
+  ],
+  "FixedDepth": [
+    "OddCycle.Depth.fixed_depth",
+    "OddCycle.Depth.many_iff",
+    "OddCycle.Depth.pentagon_iff"
+  ],
+  "FixedEight": [
+    "Balanced.Fixed.eight",
+    "Balanced.Fixed.row_eight"
+  ],
+  "FixedFailure": [
+    "OddCycle.Depth.fixed_failure",
+    "OddCycle.Depth.many_failure",
+    "OddCycle.Depth.two_failure"
+  ],
+  "FixedPeak": [
+    "Balanced.Fixed.long_bounds",
+    "Balanced.Fixed.strongest"
+  ],
+  "FixedPentagon": [
+    "Balanced.Fixed.endpoint",
+    "Balanced.Fixed.pentagon"
+  ],
+  "FixedScalar": [
+    "Balanced.Fixed.aux_bound",
+    "Balanced.Fixed.contact",
+    "Balanced.Fixed.cutoff_iff"
+  ],
+  "Full": [
+    "CapsetPaper.Geom.CAT0_iff_comparison_proof",
+    "CapsetPaper.PartII.Maj.polygon_majorization",
+    "OddCycle.Tomar.cat0_odd_complement",
+    "OddCycle.Tomar.cat0_witness",
+    "OddCycle.Tomar.comparison_odd_complement"
+  ],
+  "OddComplements": [
+    "OddCycle.balanced_split",
+    "OddCycle.mass_all",
+    "OddCycle.max_all",
+    "OddCycle.planar_witness",
+    "OddCycle.polygon_bound",
+    "OddCycle.split_all"
+  ],
+  "Rigidity": [
+    "OddCycle.Tomar.cat0_equality_criterion",
+    "OddCycle.Tomar.cat0_normalized",
+    "OddCycle.Tomar.cat0_rigidity",
+    "OddCycle.Tomar.majorized_rigidity"
+  ],
+  "RigidityCap": [
+    "Balanced.Rigid.cap_loss",
+    "Balanced.Rigid.cap_zero_end",
+    "Balanced.Rigid.cap_zero_start"
+  ],
+  "RigidityCycle": [
+    "OddCycle.Tomar.Rigid.majorant_exact",
+    "OddCycle.Tomar.Rigid.majorized_arcs"
+  ],
+  "RigidityExample": [
+    "OddCycle.Tomar.Triangle.extremal",
+    "OddCycle.Tomar.euclidean_attainment"
+  ],
+  "RigidityMass": [
+    "OddCycle.Tomar.Rigid.Extremal.deficit",
+    "OddCycle.Tomar.Rigid.Extremal.maximizers",
+    "OddCycle.Tomar.Rigid.Extremal.scale",
+    "OddCycle.Tomar.Rigid.Extremal.value"
+  ],
+  "RigiditySplit": [
+    "Balanced.Rigid.far_bound",
+    "Balanced.Rigid.rigid_split"
+  ],
+  "RigidityStrict": [
+    "OddCycle.Tomar.cat0_injective_strict",
+    "OddCycle.Tomar.cat0_line_strict"
+  ],
+  "SharpDepth": [
+    "OddCycle.Depth.envelope",
+    "OddCycle.Depth.failure",
+    "OddCycle.Depth.sharp_depth",
+    "OddCycle.Depth.sign_threshold"
+  ],
+  "SharpExample": [
+    "OddCycle.Spike.right_fails"
+  ],
+  "SharpLaw": [
+    "OddCycle.Stability.planar_lower",
+    "OddCycle.Stability.parametrization",
+    "OddCycle.Stability.nearest"
+  ],
+  "SharpSplit": [
+    "OddCycle.Spike.failure",
+    "OddCycle.Spike.sharp_prescribed_split"
+  ],
+  "SingleCAT0": [
+    "Balanced.Single.cat0_test",
+    "Balanced.Single.comparison_iff"
+  ],
+  "SitePlane": [
+    "OddCycle.Stability.realize",
+    "OddCycle.Stability.block_capacity",
+    "OddCycle.Stability.model_of_points",
+    "OddCycle.Stability.Weights.planar"
+  ],
+  "Sites": [
+    "OddCycle.Stability.Weights.range",
+    "OddCycle.Stability.Weights.metric",
+    "OddCycle.Stability.Weights.squares",
+    "OddCycle.Stability.Weights.upper",
+    "OddCycle.Stability.Weights.lower"
+  ],
+  "Sixty": [
+    "Balanced.sixty",
+    "Balanced.split_theorem"
+  ],
+  "Stability": [
+    "OddCycle.Stability.perturbation",
+    "OddCycle.Stability.short_transfer",
+    "OddCycle.Stability.long_transfer"
+  ],
+  "ThreeBlocks": [
+    "OddCycle.Stability.three_block_upper",
+    "OddCycle.Stability.homogeneous",
+    "OddCycle.Stability.short_error",
+    "OddCycle.Stability.long_error"
+  ],
+  "TomarGraph": [
+    "OddCycle.Tomar.metric_transfer",
+    "OddCycle.Tomar.planar_MAX"
+  ],
+  "Triangle15": [
+    "OddCycle.Triangle15.boundary",
+    "OddCycle.Triangle15.conclusion",
+    "OddCycle.Triangle15.exceptional"
+  ]
+}

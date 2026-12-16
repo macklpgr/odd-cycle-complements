@@ -1,0 +1,39 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,line cap=round,line join=round,
+    every node/.style={inner sep=1pt,font=\small}]
+\foreach \i/\angle in {0/268,1/295,2/331,3/4,4/39,5/70,6/105,7/135,8/164,9/203,10/231}{
+  \coordinate (P\i) at ({192+165*cos(\angle)},{70+49*sin(\angle)});
+}
+\coordinate (cross) at (P0 |- P6);
+\coordinate (upper) at (P3 |- P6);
+\coordinate (base) at (P3 |- P0);
+\fill[sea!5] (P0) rectangle (upper);
+\draw[rulecol,densely dashed,line width=.5pt]
+  (17,0 |- P0)--(400,0 |- P0) (17,0 |- P6)--(400,0 |- P6);
+\draw[mute,dashed,line width=.6pt] (P0) ++(0,-7)--(cross)--++(0,13);
+\draw[ink,line width=1pt] (P0)--(P1) (P5)--(P6);
+\draw[sea,line width=1.55pt] (P1)--(P2)--(P3)--(P4)--(P5);
+\draw[clay,line width=1.55pt] (P6)--(P7)--(P8)--(P9)--(P10)--(P0);
+\foreach \i in {0,...,10}{
+  \ifnum\i=0\def\col{clay}\else\ifnum\i<6\def\col{sea}\else\def\col{clay}\fi\fi
+  \filldraw[fill=\col,draw=white,line width=.6pt] (P\i) circle (2.7pt);
+}
+\draw[rulecol,densely dashed] (P3)++(0,4)--(upper)--++(0,13);
+\draw[mute,|-|,line width=.6pt] (cross)++(0,13)--node[above=3pt]{$X$}(upper |- 0,130.33);
+\draw[mute,|-|,line width=.6pt] (400,0 |- P0)--node[right=4pt]{$W$}(400,0 |- P6);
+\draw[mute,|-|,line width=.6pt] (378,0 |- P3)--node[right=4pt]{$d_*$}(378,0 |- P6);
+\node[below left=3pt,text=mute] at (P0) {$c$};
+\node[below right=3pt,text=clay] at (P0) {$v$};
+\node[above=4pt,text=clay] at (P6) {$u$};
+\node[right=4pt,text=sea] at (P3) {$z$};
+\node[below=4pt,text=sea] at (P1) {$f_1$};
+\node[above=3pt,text=sea] at (P5) {$f_5$};
+\node[text=clay,font=\sffamily\small] at (98,70) {cap};
+\node[text=sea,font=\sffamily\small] at (258,70) {far block};
+\end{tikzpicture}
+\caption{A schematic median cut for eleven vertices. The cap has
+endpoints $u,v$. The peak $z$ lies $X$ beyond
+the cut and $d_*$ below the nearer horizontal support.}
+\label{fig:cut}
+\end{figure}

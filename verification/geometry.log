@@ -1,0 +1,8 @@
+Minimum a in the eight quartics = 537/6560
+Minimum discriminant margin in the eight quartics = 9165378813/318179680000
+Minimum P'(y0) in the eight quartics = 2228613/9551360
+Minimum -P'''(y0) in the eight quartics = 8817/4100
+Minimum P(1) in the eight quartics = 17749/149240
+Height constants and cleared polynomial identities passed.
+Affine corners passed at 68 sample sizes, including every size 2 through 64.
+Localization and rounding bounds passed, including all 126 small sizes.

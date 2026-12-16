@@ -1,0 +1,31 @@
+\begin{figure}[ht]
+\centering
+\begin{tikzpicture}[x=1pt,y=1pt,line cap=round,
+    every node/.style={font=\footnotesize,inner sep=2pt}]
+\pgfmathsetmacro{\slope}{4/(9-2*sqrt(6))}
+\pgfmathsetmacro{\cut}{1/(4*\slope*\slope)}
+\pgfmathsetmacro{\join}{sqrt(\cut)}
+\draw[rulecol,line width=.55pt,->] (0,0)--(343,0) node[right,text=mute] {$\lambda$};
+\draw[rulecol,line width=.55pt,->] (0,0)--(0,128) node[above,text=mute] {$\Phi(\lambda)$};
+\draw[rulecol,dashed] ({180*\cut},0) -- ({180*\cut},{60*\join});
+\draw[rulecol,densely dashed] (0,60)--(180,60)--(180,0);
+\node[left,text=mute] at (0,60) {$1$};
+\node[below,text=mute] at (180,0) {$1$};
+\node[below left,text=mute] at (0,0) {$0$};
+\node[below,text=clay] at ({180*\cut},0) {$\lambda_*$};
+\draw[mute,dashed,line width=.8pt,domain=\join:1.35,samples=36]
+ plot ({180*\x*\x},{60*\x});
+\draw[sea,line width=1.7pt,domain=0:\join,samples=26]
+ plot ({180*\x*\x},{60*\x});
+\draw[clay,line width=1.7pt] ({180*\cut},{60*\join})--({180*1.8225},{60*(\slope*1.8225+1/(4*\slope))});
+\filldraw[fill=clay,draw=white,line width=.6pt] ({180*\cut},{60*\join}) circle (2.7pt);
+\node[above left=2pt,text=clay] at (299,{60*(\slope*299/180+1/(4*\slope))}) {$\kappa\lambda+1/(4\kappa)$};
+\node[below=4pt,text=mute] at (298,77) {$\sqrt{\lambda}$};
+\draw[sea!75,line width=.55pt] (24,23)--(24,65)--(50,65);
+\node[right=2pt,text=sea,font=\sffamily\footnotesize] at (50,65) {three sites};
+\end{tikzpicture}
+\caption{The limit on the scale $\lambda=m^2t$. At $\lambda_*$
+the linear branch is tangent to the square root. The dashed continuation
+is what the three-site deformation alone would give.}
+\label{fig:profile}
+\end{figure}

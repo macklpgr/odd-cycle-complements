@@ -1,0 +1,39 @@
+\begin{figure}[!h]
+\centering
+\begin{tikzpicture}[x=.93pt,y=.93pt,line cap=round,
+    every node/.style={inner sep=1pt,font=\small}]
+\foreach \i in {0,...,10}{
+  \coordinate (p\i) at ({82+48*cos(90-360*\i/11)},{57+48*sin(90-360*\i/11)});
+}
+\foreach \i in {0,...,10}{
+  \foreach \j in {0,...,10}{
+    \pgfmathtruncatemacro{\gap}{\j-\i}
+    \ifnum\gap>1\ifnum\gap<10
+       \draw[ocean!41,line width=.52pt] (p\i)--(p\j);
+    \fi\fi
+  }
+}
+\draw[mute,densely dashed,line width=.55pt] (p0) \foreach \i in {1,...,10}{--(p\i)} --cycle;
+\foreach \i in {0,...,10}{
+  \ifnum\i=0\def\col{clay}\else\ifnum\i<6\def\col{sea}\else\def\col{ocean}\fi\fi
+  \filldraw[fill=\col,draw=white,line width=.6pt] (p\i) circle (3pt);
+  \node[text=\col,font=\footnotesize] at
+  ({82+59*cos(90-360*\i/11)},{57+59*sin(90-360*\i/11)}) {\ifnum\i=0 $Z$\else $\i$\fi};
+}
+\draw[rulecol,->,line width=.8pt] (168,57)--(202,57);
+\coordinate (A) at (238,39);
+\coordinate (B) at (418,39);
+\coordinate (Z) at (328,{39+90*sqrt(23)/11});
+\fill[sea!4] (A)--(Z)--(B)--cycle;
+\draw[ink,line width=.95pt] (A)--node[above=2pt]{$b$}(Z)
+     --node[above=2pt]{$b$}(B)--node[below=2pt]{$a$}(A);
+\foreach \site/\col in {A/sea,B/ocean,Z/clay}{
+ \filldraw[draw=white,fill=\col,line width=.6pt] (\site) circle (3.5pt);
+}
+\node[below=6pt,text=sea,align=center] at (A) {$A$\\[-1pt]\footnotesize $1$ to $5$};
+\node[below=6pt,text=ocean,align=center] at (B) {$B$\\[-1pt]\footnotesize $6$ to $10$};
+\node[above=5pt,text=clay] at (Z) {$Z$};
+\end{tikzpicture}
+\caption{For eleven labels, the 44 chords give $E$. At equality $a/b=11/6$.}
+\label{fig:eq}
+\end{figure}

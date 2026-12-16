@@ -1,0 +1,22 @@
+\begin{figure}[!ht]
+\centering
+\begin{tikzpicture}[x=18pt,y=15.6pt,
+ every node/.style={inner sep=0pt,font=\small}]
+\foreach \row/\values/\labeltext/\outcome in {
+3/{A,A,A,A,A,B,B,B,B,B,C}/{$0\le t<g_5$}/{triangle deformation},
+2/{A,A,A,A,A,B,B,B,B,C,C}/{$t=g_5$}/{repeated singleton},
+1/{A,A,A,A,B,B,B,B,C,C,C}/{$t=\sigma_5$}/{copies in opposite blocks},
+0/{A,A,A,A,B,C,C,B,B,B,B}/{$t_1<t<t_2$}/{$A,B$ in the same block}}{
+ \foreach \s [count=\i from 0] in \values {
+   \def\one{A}\def\two{B}
+   \ifx\s\one\def\col{sea}\else\ifx\s\two\def\col{ocean}\else\def\col{clay}\fi\fi
+   \fill[\col!10,rounded corners=2pt] (\i-.45,\row-.42) rectangle (\i+.45,\row+.42);
+   \node[text=\col,font=\sffamily\bfseries\footnotesize] at (\i,\row) {\s};
+ }
+ \node[left=14pt] at (0,\row) {\labeltext};
+ \node[right=14pt, text=mute] at (10,\row) {\outcome};
+}
+\end{tikzpicture}
+\caption{Orders attaining the three-site bound at four deficit budgets for $m=5$.}
+\label{fig:orders}
+\end{figure}

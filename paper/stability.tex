@@ -1,0 +1,791 @@
+\section{Exact stability near equality}\label{sec:stability}
+
+For the rest of the stability argument normalize $C(d)=1$. Denote the
+distances in \eqref{eq:triangle} at this scale by
+\[
+ a_*=1-\frac1{4(m+1)^2},\qquad b_*=\frac1{4\mu}.
+\]
+Write $d^{*,k}$ for the corresponding array with singleton $k$.
+All rotations are allowed, but the cyclic labelling is kept. Define
+\[
+ \delta=L_m-E,\qquad
+ \Delta=\min_k\max_{i,j}|d_{ij}-d^{*,k}_{ij}|,\qquad
+ M_m(t)=\sup_{\delta\le t}\Delta\quad(t\ge0),
+\]
+where the supremum runs over all normalized CAT(0) lists. Two equal
+masses give $d_{ij}\le1$, so $\Delta\le1$.
+
+\begin{theorem}[Stability and its transition]\label{th:stability}
+Set
+\[
+ c_m'=\sqrt{\frac{m+1}{m-1}},\qquad B_m(t)=c_m'\sqrt t+\frac{t}{m-1},
+ \qquad \kappa=\frac4{9-2\sqrt6},\qquad \lambda_*=\frac1{4\kappa^2}.
+\]
+For every $m\ge2$ we have
+\begin{equation}\label{eq:exact}
+ M_m(t)=B_m(t)\quad\text{for}\quad 0\le t\le T_m:=\min\left\{\frac{10^{-4}}m,\frac{1}{64(m^2-1)}\right\}.
+\end{equation}
+Define $t_m=\sup\{T\ge0:M_m(t)=B_m(t)\text{ for all }t\in[0,T]\}$.
+Then
+\begin{equation}\label{eq:endpoint}
+                         m^2t_m\longrightarrow\lambda_* .
+\end{equation}
+More generally, as $m\to\infty$, $t>0$ and $mt\to0$,
+\begin{equation}\label{eq:modulus}
+ M_m(t)=\max_{0\le z\le t}
+       \left\{c_m'\sqrt{t-z}+\kappa m z\right\}+o(mt).
+\end{equation}
+In particular, if $m^2t\to\lambda<\infty$, then
+\begin{equation}\label{eq:phi}
+ m M_m(t)\ \longrightarrow\ \Phi(\lambda)=
+ \begin{cases}
+    \sqrt\lambda,&0\le\lambda\le\lambda_*,\\
+    \kappa\lambda+1/(4\kappa),&\lambda\ge\lambda_*.
+ \end{cases}
+\end{equation}
+If $m^2t\to\infty$ and $mt\to0$, then $M_m(t)\sim\kappa mt$.
+All the sharp lower bounds here require at most four planar sites.
+For arbitrary sequences $t\ge0$ with $m\to\infty$, one has
+$M_m(t)\to0$ exactly when $mt\to0$.
+\end{theorem}
+
+\input{profile}
+
+There are two ways to lose in the main inequality. With the correct
+singleton $k$, one can use a suboptimal probability distribution or
+have positive score $F_k$. The first loss allows a triangle to change
+shape. The second allows a block to separate. The main point in
+\eqref{eq:endpoint} is that the first mechanism is \emph{exactly}
+optimal up to the indicated scale. A limiting estimate with an
+unspecified small error would not imply this.
+
+\subsection{Locating both long blocks}
+
+For any set used as a distance argument take the uniform average over
+its indices, independently for repeated arguments. We use the same
+convention for potentials. For consecutive arcs $A,\{k\},B$ with
+$|A|=|B|=m$, put
+\[
+ \begin{gathered}
+ a=d(A,B),\quad b=d(A,k),\quad c=d(B,k),\quad
+ h_A=d(A,A),\quad h_B=d(B,B),\quad h=\max(h_A,h_B),\\
+ \ell=\lambda^{(k)},\quad p=d\ell,\quad
+ g=1-Q_d(\ell),\qquad z=F_k(d)/m^2,\quad s=\nu/\mu=1/(m+1).
+ \end{gathered}
+\]
+Here $\ell$ is a probability vector. The choice of $k$ determines
+the arcs up to reversal.
+
+The identity $\delta=z+L_m g$ follows from \eqref{eq:score}.
+For any nonnegative vector $w$ define
+\[
+ N(w)=\Big(\sum_i w_i\Big)^2-2w^\top d w\ge0,\qquad q_j=1-2p_j .
+\]
+For $e_B$ the uniform probability on $B$, we have, for $t\ge-\mu$,
+\[
+        N(\ell+t e_B)=g+2tq_B+(1-2h_B)t^2\ge0 .
+\]
+In particular, if $\sqrt g\le\nu$, then $|q_j|\le\sqrt g$ for
+every index, by using $w=\ell\pm\sqrt g\,e_j$ with the point mass
+$e_j$ (both infinitesimal signs when $g=0$). The same bound holds
+for class averages. Taking $t=-\mu$ eliminates $B$ entirely.
+Expanding the remaining two classes, and similarly eliminating the
+singleton, gives
+\begin{align}
+ b-b_*&=-\frac{m+1}2(h_A-h_B)+\frac{q_B}{2\nu}-\frac g{4\mu\nu},
+       \label{eq:shortmass}\\
+ a-a_*&=-\frac{h_A+h_B}2+\frac{\nu q_k}{2\mu^2}-\frac g{4\mu^2}.
+       \label{eq:longmass}
+\end{align}
+The formula for $c$ interchanges the long arcs.
+Only nonnegative masses were tested. In particular no assumption
+of negative type on $d$ has been made.
+
+\begin{lemma}[Localization]\label{lem:local}
+If $m\delta\le10^{-4}$ one can choose the arcs so that
+\begin{equation}\label{eq:budget}
+       \delta=z+L_m g,\qquad z,g\ge0,\qquad h\le4z.
+\end{equation}
+Along any sequence with $m\delta\to0$, the majorant distances and
+the original distances both differ from $d^{*,k}$ by $o(1)$ uniformly
+over the indices.
+\end{lemma}
+
+\begin{proof}
+Use a planar majorant $d'$ as in \eqref{eq:majorant}, with the
+original side lengths. For every $j$,
+$F_j(d')\le F_j(d)\le m^2\delta$. We first find a short far block
+$A$. Throughout this proof diameters refer to $d'$.
+
+\smhead{One short block.}
+For $2\le m<128$, uniform sampling gives $D\le n^2/4$, and as in
+the equality argument
+\[
+ (4m-1)D(d')-nm^2S\ge \frac{n(m-1)}{4(m+1)}-nm^2\delta>0 .
+\]
+Thus we can use the median split with \eqref{eq:positive}.
+
+For $m\ge128$, we can obtain a stronger bound without assuming the
+majorant belongs to $\poly$. Summing the shorter paths gives
+$D\le m(m+1)S/2$. Since $E\ge m(m+1)-2$ and $D\le n^2/4$,
+\begin{equation}\label{eq:perim}
+ 2\le S\le S_0=2+\frac1{2(m+1)}+\delta,\qquad
+ \frac{D(d')}{S}\ge1+\frac{L_m-\delta}{S_0}=\frac{n^2}{4S_0}.
+\end{equation}
+The moment proof before the strict use of $\poly$ gives
+\[
+ \frac{n^2 d_0}{8(1+d_0)}
+       \le\frac{n^2}4-\frac{2D(d')}{S},\qquad d_0=\eta(1-\eta).
+\]
+Hence $d_0\le 2(S_0-2)/(4-S_0)\le .51/m$. First using
+$\eta\le2d_0$, then $\eta=d_0/(1-\eta)$, gives $\eta\le .6/m$.
+Restoring the perimeter in \eqref{eq:span} yields $M\ge1-.6/m$
+and $W\le .8/\sqrt m$. The median peak has $X\ge M/2\ge3W$.
+Whenever $X\ge3W$ and $X>0$ the radial test applies with $\rho=5/8$,
+since $X-W\ge(5/8)\sqrt{X^2+W^2}$. Its gain coefficient is at least $1/4$.
+
+In either case take $A$ to be the upper block of the median split.
+Set $K=100$ for $m<128$ and $K=4$ otherwise. By \eqref{eq:chain}
+and the path bound for each pair,
+\begin{equation}\label{eq:arc}
+   \sum_i w_i\ell_i\le K m^2\delta,\quad
+   \operatorname{diam} A\le\frac{K m^2\delta}{m-1}\le .02,\qquad
+   h_A\le 2K\delta\le .01 .
+\end{equation}
+
+\smhead{The cap.}
+Choose $k$ to be the endpoint carrying at least half the mixture in
+\eqref{eq:chain}, and let $B$ be the rest of the cap. Write $i,o$
+for its ends adjacent to $k,A$ respectively. Nonnegativity of the
+mixture gives $F_k(d')\ge-m^2\delta$. Thus \eqref{eq:majorant} gives
+\begin{equation}\label{eq:lossmaj}
+ 0\le g\le 2\delta/L_m,\quad
+ \sum_{j<l}(d'_{jl}-d_{jl})\le2m^2\delta,\quad
+ 0\le d'_{jk}-d_{jk}\le2m\delta .
+\end{equation}
+Since $L_m\ge m^2$, setting $e=\sqrt g/\mu$ gives
+$(m+1)e=(2m+3)\sqrt g\le .035$, and at most $.003$ for $m\ge128$.
+So $\sqrt g\le\nu$ and $|p_j-p_l|\le\sqrt g$. In particular
+\begin{equation}\label{eq:potentials}
+     p_A=\mu(a+h_A)+\nu b,\quad
+     p_B=\mu(a+h_B)+\nu c,\quad p_k=\mu(b+c)
+\end{equation}
+imply $|b+c-2b_*|\le e/2$ and
+$|b-c-(m+1)(h_B-h_A)|\le(m+1)e$.
+
+Write $D_o=d(o,B)$, $a_o=d(o,A)$, $c_j=d(j,k)$ for $j\in B$,
+and let $L_B$ be the path length along $B$. In the finite expression
+for $C_{\rm far}$ all positive terms are sides. Hence
+$C_{\rm far}(d)\ge C_{\rm far}(d')\ge0$. Subtract it from
+$F_k(d)$ and divide by $m^2$ to get
+\[
+        c_i+L_B-c+a_o-a-h_B/2\le\delta .
+\]
+The path via each vertex of $B$ gives $c_i+L_B\ge c+D_o$ by
+averaging. Also
+$(p_o-p_B)/\mu=D_o-h_B+a_o-a+s(c_o-c)$ and $|c_o-c|\le D_o$.
+Consequently
+\begin{equation}\label{eq:charge}
+                    h_B/2\le sD_o+\delta+e .
+\end{equation}
+
+For $m<128$ the majority orientation in \eqref{eq:mixture} and
+\eqref{eq:cap} gives
+\[
+ L_B\le\frac{4m^4\delta}{(m-1)^2}\le .052,\qquad h_B\le L_B/2 .
+\]
+Indeed each edge separates at most $m^2/4$ unordered pairs in $B$.
+Using $D_o\le L_B$ gives $(m+1)h_B\le .175$ by \eqref{eq:charge}.
+
+For $m\ge128$ we will apply the radial test again at the opposite
+end. At least half of $A$ are weakly closer to $k$ than to $o$
+in $d'$. On this subset the mean enlargement of the distance to $o$
+is at most $4m\delta$ by \eqref{eq:lossmaj}. Therefore
+$a_o\ge b-4m\delta-2\operatorname{diam} A\ge b-14m\delta$.
+Comparing $p_o$ with $p_k$ gives $D_o\le c+14m\delta+e$.
+It follows from \eqref{eq:charge} that
+\[
+ b-c\le 2c+28m\delta+2e+2(m+1)\delta+3(m+1)e\le2c+.015 .
+\]
+Thus $c\ge .24$ by the bound on $b+c$. If the median coordinate
+is $c_0$ with minimum zero, then $c\le\sqrt{c_0^2+W^2}$, so
+$c_0\ge3W$ and $c_0>0$. The cap has the $m+1$ smallest
+projections, so its maximum is the median $c_0$, attained at an
+endpoint by monotonicity. Remove this endpoint. A vertex at zero
+remains, so the bottom $m$-block has depth $c_0$ for the reversed
+projection. It satisfies \eqref{eq:arc} with $K=4$.
+It cannot contain $k$, since this would give $c\le5m\delta+1/m$.
+So this block is $B$, with $\operatorname{diam} B\le5m\delta$
+and $h_B\le8\delta$.
+
+\smhead{Charging both blocks to the score.}
+In both regimes $(m+1)h\le .175$, so $|b-c|\le .21$ and both
+$b,c$ differ from $b_*$ by at most $.11$. Also $h_B\le .026$,
+$\sqrt g\le .005$ and \eqref{eq:longmass} gives $a\ge .95$.
+These same bounds before rounding imply the convergence assertion.
+Indeed both diameters, $(m+1)h$ and $(m+1)e$ tend to zero as
+$m\delta\to0$. Use \eqref{eq:lossmaj} for distances to $k$ and for
+the average enlargement between the long blocks.
+
+In the majorant, distances from $k$ to either block are at most
+$7/12+.11+.052+2m\delta<.75$. Every point of a block edge is at
+least $a-\operatorname{diam} A-\operatorname{diam} B>.87$ from
+each vertex of the other block, by convexity of the norm and averaging.
+Thus either block can serve as the far block with all its vertices
+strictly closer to $k$ than to the other cap endpoint. The cap angle
+along its edges is acute, with sine at most $.75/.87$ by the sine
+law. The two radial unit vectors therefore satisfy $P\cdot Q\ge1/2$.
+The penalty vanishes, and
+\[
+       m|iP-(m-i)Q|\le m^2-w_i(1+P\cdot Q)
+\]
+by $\sqrt{1-u}\le1-u/2$. As in Section~\ref{sec:anglelocal},
+integrating without the penalty gives at least $w_i\ell_i/2$ per
+edge of $C_{\rm far}$, using the path upper bound on its subtracted
+pair sum. By \eqref{eq:mixture} and \eqref{eq:majorant},
+$F_k(d)\ge F_k(d')\ge m^2h_A/4$ and likewise for $B$.
+This proves \eqref{eq:budget}.
+\end{proof}
+
+\subsection{An exact finite comparison}
+
+
+For $Y\in A$ the mean $d(Y,A)$ is at most $m h_A/2$, since pairs
+containing $Y$ occur twice in the ordered sum. This bounds the
+error in replacing the mean distance from $A$ to any site by that
+from $Y$. Also $d(Y,Y')\le d(Y,A)+d(Y',A)$ for $Y'\in A$.
+In \eqref{eq:shortmass} the internal means cost at most $(m+1)h/2$,
+and replacing the mean by one entry costs at most $mh/2$.
+In \eqref{eq:longmass} the two replacements cost at most $mh$
+in total and the mass terms are smaller since $\nu<\mu$.
+Using \eqref{eq:budget} and $4\mu\nu L_m=m-1$ gives
+\begin{equation}\label{eq:master}
+ \Delta\le\frac{\sqrt g}{2\nu}+\frac{g}{4\mu\nu}+(m+1)h
+          = B_m(\delta-z)+(m+1)h .
+\end{equation}
+For $0<\delta\le T_m$ we have
+\[
+ B_m(\delta)-B_m(\delta-z)\ge
+ \left(\frac{c_m'}{2\sqrt\delta}+\frac1{m-1}\right)z
+ \ge 4(m+1)z+\frac{z}{m-1} .
+\]
+Since $h\le4z$, this proves $\Delta\le B_m(\delta)$, strictly
+if $z>0$. The case $\delta=0$ is Theorem~\ref{th:main}.
+More generally \eqref{eq:master} gives
+$\Delta\le B_m(\delta)+4(m+1)\delta$ for $m\delta\le10^{-4}$.
+Together with $\Delta\le1$, this yields
+$\Delta\le c_m'\sqrt\delta+O(m\delta)$ for all $m,\delta$.
+
+\begin{prop}[Exact extremizers on the first branch]\label{prop:first}
+For $0<t\le T_m$ the maximum in \eqref{eq:exact}
+is attained by a unique array up to rotation and reflection.
+It has the same three arcs as at equality. Its maximizing class
+masses are proportional to $\mu,\mu+\sqrt{t/L_m},\nu$ on $A,B,\{k\}$.
+\end{prop}
+\begin{proof}
+Write $r=\sqrt{t/L_m}<\nu$. Take three unit vectors $U,V,W$ in the
+plane with
+\begin{equation}\label{eq:gram}
+                    \mu U+(\mu+r)V+\nu W=0 .
+\end{equation}
+These exist by the strict triangle inequalities on the coefficients.
+Use the three squared chord lengths divided by four as distances,
+for instance $b=|U-W|^2/4$. They form a metric triangle, hence admit
+a planar realization. Indeed the origin is strictly inside the triangle
+on the unit circle, so the triangle is acute and its squared sides
+satisfy the strict triangle inequalities. Repeat the sites on the
+three arcs. The matrix $\mathbf1\mathbf1^\top-2d$ is the Gram matrix
+of the repeated vectors. Thus $C=1$ by \eqref{eq:gram} and
+$g=r^2,\ q_B=-r$. On any such constant arcs $F_k=0$ by the cross
+counts in Section~\ref{sec:equality}. Hence $\delta=t$ and
+$b_*-b=B_m(t)$ by \eqref{eq:shortmass}.
+Since $B_m(t)<.013$ in this range, the closest of
+$0,b_*,a_*$ to this distance is $b_*$, so no rotation can reduce
+the error. This proves the lower bound in \eqref{eq:exact}. In
+particular the construction still supplies that lower bound for
+$t=O(1/m^2)$ as $m\to\infty$, with any fixed implied constant.
+
+For equality in the upper bound we need $\delta=t$ and $z=h=0$.
+Thus both arcs are constant. The error in \eqref{eq:longmass}
+is strictly smaller than $B_m(t)$ since $\mu>\nu$. After a possible
+reflection, equality in \eqref{eq:shortmass} requires $q_B=-r$.
+Hence $N(\ell+r e_B)=0$. All three masses are positive, so the
+three-class matrix annihilates this vector by stationarity of $N$.
+Its diagonal entries are one, and these three linear equations
+determine all three off-diagonal entries uniquely (the absolute
+determinant is $2\mu(\mu+r)\nu$). They are the Gram entries above.
+That Gram matrix has rank two, giving the stated maximizing masses.
+\end{proof}
+
+\subsection{The complete answer on three constant arcs}\label{sec:three}
+
+The three-block problem can be solved at every deficit. Let
+$M_m^{(3)}(t)$ denote the same supremum as $M_m(t)$ restricted to
+lists constant on consecutive arcs of sizes $m,1,m$. We allow sites
+to coincide. Put
+\[
+ u_*=\frac1{2(m+1)},\qquad v=\sqrt{\frac{t}{m^2-1}},\qquad
+ t_0=L_m\nu^2=\frac{m-1}{4(m+1)} .
+\]
+Then
+\begin{equation}\label{eq:three}
+ M_m^{(3)}(t)=\max\big\{\min\{b_*,B_m(t)\},\
+                 \min\{a_*,2u_*v+v^2\}\big\}\qquad(t\ge0).
+\end{equation}
+The same formula holds over arbitrary metric spaces.
+
+\begin{proof}
+Write $a,b,c$ for the three distances as before. The original singleton
+always gives the smallest error. Indeed a different singleton belongs to
+one of the old long arcs, so its distance zero to another member of that
+arc costs $b_*$. This covers both short-distance errors since $b,c\in[0,1]$
+and $b_*>1/2$. Every shift also places some pair from opposite old long
+arcs in opposite new long arcs. Indeed number the old arcs $0,\dots,m-1$
+and $m,\dots,2m-1$. At least one of the pairs $(0,m)$ and $(1,m+1)$
+avoids the new singleton. Its two indices are too far apart to lie
+in one new arc.
+
+Here $z=h=0$ for the original singleton. If $t\le t_0$ we have
+$\sqrt g\le\nu$, so the same mass tests give $\Delta\le B_m(t)$
+without localization. The construction \eqref{eq:gram} attains this
+for $0<t<t_0$. At $t_0$ take $a=c=1$, $b=0$. Its capacity is one
+and its error is $b_*=B_m(t_0)$. This supplies the first term in
+\eqref{eq:three} for all $t$, by monotonicity of the supremum.
+
+To handle the long distance set $u=\sqrt{1-a}$. Testing masses
+proportional to $1,1,2s$ gives $a+2s(b+c)\le(1+s)^2$ for $s>0$.
+Take $s=u$, or let $s\downarrow0$ if $u=0$, to get $b+c\le1+u$.
+Consequently
+\[
+ E=(m^2-1)a+(m-1)(b+c)
+     \le L_m-(m^2-1)(u-u_*)^2 .
+\]
+So $|a-a_*|\le\min\{a_*,2u_*v+v^2\}$. For $t\ge t_0$ this and the
+short-distance bound $b_*$ finish the upper estimate.
+The long-distance bound is always attained by taking
+$u=\min\{1,u_*+v\}$, $a=1-u^2$, $b=c=(1+u)/2$. These are planar
+triangle distances, allowing degeneracy, and for $X+Y+Z=1$,
+\[
+             1-Q(X,Y,Z)=a(X-Y)^2+(1-(1+u)(X+Y))^2 .
+\]
+The masses proportional to $1,1,2u$ give capacity one. This proves
+\eqref{eq:three}.
+\end{proof}
+
+Thus $B_m(t)$ is exact within this class all the way to $t_0\to1/4$.
+The unrestricted problem changes regime at scale $m^{-2}$.
+
+
+\section{Where the triangle ceases to be optimal}\label{sec:transition}
+
+We next compute the exact cost, to first order, of separating a
+long arc. In this section $m\to\infty$ and $m\delta\to0$.
+Use the arcs of Lemma~\ref{lem:local}. In particular $h=O(\delta)$
+and all within-arc distances are $O(mh)$. We have
+\begin{equation}\label{eq:excess}
+      a\to1,\quad b,c\to1/2,\qquad b+c-a=\frac{1}{2m}+o(1/m).
+\end{equation}
+Indeed $2\mu(b+c)=1-q_k$ and the bound on $q_k$ gives
+$b+c-2b_*=O(\sqrt\delta/m)$, while \eqref{eq:longmass} gives
+$a-a_*=O(h+\sqrt\delta/m)$.
+
+\begin{lemma}[Cost of separating an arc]\label{lem:cost}
+Suppose $h>0$ and, uniformly within each long arc,
+\begin{equation}\label{eq:station}
+                      |p_i-p_j|=o(h).
+\end{equation}
+Then $z\ge(1/\kappa-o(1))h$.
+\end{lemma}
+\begin{proof}
+For $Y\in A$ write
+\[
+ D_Y=d(Y,A),\qquad a_Y=d(Y,B),\qquad b_Y=d(Y,k),\qquad
+ U_Y=D_Y+a_Y-a,\quad V_Y=D_Y+b_Y-b.
+\]
+Both $U_Y,V_Y$ are nonnegative by the triangle inequality. Averaging
+\eqref{eq:station} over the class and applying \eqref{eq:potentials}
+gives
+\begin{equation}\label{eq:uv}
+ U_Y=h_A-s(b_Y-b)+o(h)=h_A+sD_Y-sV_Y+o(h).
+\end{equation}
+Majorization of a quadrilateral preserves its sides and increases
+neither diagonal on passage back to the CAT(0) space. Thus Euclidean
+Ptolemy applies to the original distances. For independent uniform
+$X\in A$, $W\in B$ use it on $X,Y,W,k$ in that order. Averaging
+gives $a b_Y\le D_Y c+a_Y b$. Consequently
+\[
+  (a+sb)(b_Y-b)\le D_Y(c-b)+b h_A+o(h)=o(mh).
+\]
+In particular $b_Y-b\le o(mh)$, a one-sided estimate.
+
+\smhead{Two triangle deficits.}
+We show that
+\begin{equation}\label{eq:vbound}
+             V_Y\ge \left(\frac74-\sqrt{\frac32}\right)h_A+o(h).
+\end{equation}
+The coefficient exceeds $1/2$. We may suppose $V_Y\le h_A$.
+For the same $X,W$ write
+\[
+ \begin{gathered}
+ l=d(X,Y),\quad A_0=d(X,W),\quad B_0=d(X,k),\quad C_0=d(k,W),\\
+ u=l+d(Y,W)-A_0,\quad v=l+d(Y,k)-B_0,\quad P=B_0+C_0-A_0 .
+ \end{gathered}
+\]
+Thus $u,v,P\ge0$ and $\E u=U_Y,\ \E v=V_Y$.
+Majorize the quadrilateral $X,Y,k,W$ in this order. Its planar
+diagonals $B'_0,R'$ from $X$ to $k$ and from $Y$ to $W$ satisfy
+$B_0\le B'_0\le B_0+v$ and $R'\ge d(Y,W)$.
+Let $e_Y,e_k,e_W$ be unit directions in this plane from $X$.
+If $l=0$ the estimates with factor $l$ are trivial. Otherwise
+the cosine law gives
+\begin{align*}
+ u&\le l+R'-A_0
+     =\frac{lA_0|e_Y-e_W|^2}{R'+A_0-l}
+     \le(1+o(1))\frac l2|e_Y-e_W|^2,\\
+ v&\ge l+d(Y,k)-B'_0
+     =\frac{lB'_0|e_Y-e_k|^2}{d(Y,k)+B'_0-l}
+     \ge\frac l2|e_Y-e_k|^2,\\
+ \frac l2|e_k-e_W|^2
+   &=l\frac{(C_0+B'_0-A_0)(C_0+A_0-B'_0)}{2A_0 B'_0}
+     \le (1+o(1))l(P+v).
+\end{align*}
+All errors are uniform since $l=O(mh)=o(1)$ and
+$(A_0,B_0,C_0)\to(1,1/2,1/2)$ uniformly. Apply the triangle
+inequality first for unit directions, then in $L^2$ of the samples, to get
+\[
+             \sqrt{U_Y}\le(1+o(1))
+              \left(\sqrt{V_Y}+\sqrt{\E[l(P+v)]}\right).
+\]
+Here $\E[lv]=o(h)$. Also $\E|l-D_Y|\le h_A$ by comparison with an
+independent copy of $X$. Since $\sup P=o(1)$,
+\[
+                 \E[lP]=D_Y\E P+o(h)=\frac{D_Y}{2m}+o(h)
+\]
+by \eqref{eq:excess}. Using \eqref{eq:uv}, we conclude
+\[
+   \sqrt{V_Y}\ge \sqrt{h_A+D_Y/m}-\sqrt{D_Y/(2m)}+o(\sqrt h).
+\]
+Put $\Psi(t)=(\sqrt{1+t}-\sqrt{t/2})^2$ for $0\le t\le1/2$.
+For $h_A>0$ this yields
+$V_Y\ge h_A\Psi(D_Y/(m h_A))+o(h)$, also valid if $V_Y>h_A$.
+Indeed $\Psi$ decreases strictly from $1$ to $7/4-\sqrt{3/2}$.
+This proves \eqref{eq:vbound}, trivially true if $h_A=0$,
+and also its counterpart on $B$.
+
+\smhead{The two ends of each arc.}
+Write $i_A,o_A$ for the endpoints of $A$ adjacent to $k$ and
+to $B$, and $L_A$ for its length. Use the corresponding notation
+on $B$, there writing $c_Y=d(Y,k)$ and $a_Y=d(Y,A)$. Put
+\[
+ \begin{aligned}
+ T_A&=L_A+b_{i_A}-b+a_{o_A}-a-h_A/2,\\
+ T_B&=L_B+c_{i_B}-c+a_{o_B}-a-h_B/2,\\
+ J&=a_{o_A}+a_{o_B}-d(o_A,o_B)-a .
+ \end{aligned}
+\]
+Then $z=T_A+T_B-J$ by expanding the score, since
+$D+(m-1)R_k=m^2(a+b+c+(h_A+h_B)/2)$.
+Averaging the paths from the two ends gives
+$L_A\ge D_{o_A}+D_{i_A}$. Thus
+\[
+ T_A\ge V_{i_A}+h_A/2-s(b_{o_A}-b)+o(h)
+        \ge V_{i_A}+h_A/2+o(h)
+\]
+by \eqref{eq:uv} and the one-sided estimate. Keep the signed
+term on $B$. Since $d(o_A,o_B)\ge a_{o_A}-D_{o_B}$,
+\[
+ J\le a_{o_B}-a+D_{o_B}=h_B-s(c_{o_B}-c)+o(h).
+\]
+It follows that $T_B-J\ge V_{i_B}-h_B/2+o(h)$.
+Taking $A$ to be the arc with $h_A=h$, we obtain
+\begin{equation}\label{eq:costslack}
+ z\ge\left(\tfrac12+\Psi\left(\frac{D_{i_A}}{mh}\right)\right)h
+            +\big(\Psi(1/2)-\tfrac12\big)h_B+o(h).
+\end{equation}
+This proves the lemma since $1/2+\Psi(1/2)=1/\kappa$ and
+$\Psi(1/2)>1/2$.
+\end{proof}
+
+\subsection{Two uses of near stationarity}
+
+If $w$ is nonnegative and each of its entries on the long arcs is
+at least $m^{-3/2}$, put $v=m^{-3/2}$. Testing
+$N(w\pm v(e_i-e_j))\ge0$ within either long arc gives
+\begin{equation}\label{eq:transfer}
+            |(dw)_i-(dw)_j|\le \frac{N(w)}{4v}+v d_{ij}.
+\end{equation}
+In particular, with $w=\ell$ this is $O(\delta/\sqrt m)$.
+We may take $\delta>0$ by Theorem~\ref{th:main}.
+If $h/\delta$ stays bounded below by a positive constant,
+Lemma~\ref{lem:cost} applies. If $h/\delta\to0$, the last term
+of \eqref{eq:master} is already $o(m\delta)$. Passing to subsequences
+of $h/\delta\in[0,4]$ thus proves
+\begin{equation}\label{eq:asymptotic}
+       \Delta\le c_m'\sqrt{\delta-z}+\kappa m z+o(m\delta).
+\end{equation}
+Maximizing over $z$ gives the upper bound in \eqref{eq:modulus},
+since the maximum is increasing in $\delta$. Equivalently one may
+apply \eqref{eq:asymptotic} to arrays within $o(mt)$ of the supremum.
+
+A sharper use of \eqref{eq:transfer} controls the endpoint of the
+\emph{exact} formula. Fix $0<\lambda_0<\lambda_*$. We claim that
+for all sufficiently large $m$, if $0<\delta\le\lambda_0/m^2$
+and $h>0$, then $\Delta<B_m(\delta)$. Otherwise take a contrary
+sequence with $h/\delta$ converging in $[0,4]$ by subselection.
+If its limit is positive, \eqref{eq:station} holds as above.
+Suppose $h=o(\delta)$. The internal distances are
+$O(mh)=o(\sqrt\delta)$ and the errors on $A\times B$ are
+$O(mh+\sqrt\delta/m)=o(\sqrt\delta)$ by \eqref{eq:longmass}.
+Thus some distance from $k$ differs from $b_*$ by at least
+$B_m(\delta)$. Exchange $A,B$ if needed so that its other end
+lies in $A$. Comparing \eqref{eq:shortmass} with
+$B_m(\delta)\ge B_m(\delta-z)$ yields
+\[
+                    \sqrt g-|q_B|=O(h).
+\]
+Indeed, replacing the entry by its class mean and dropping the internal
+means costs at most $(m+1)h$. The unused mass term
+$(\sqrt g-|q_B|)/(2\nu)$ cannot exceed this cost.
+Choose the sign in $w=\ell\pm\sqrt g\,e_B$ to minimize $N(w)$.
+Since $\sqrt g\le\sqrt{\delta/L_m}=O(m^{-2})$,
+\[
+         0\le N(w)\le2\sqrt g(\sqrt g-|q_B|)=O(h/m^2).
+\]
+The perturbation changes potential differences by at most
+$\sqrt g\,d_{ij}=O(h/m)$ within an arc, and the entries still
+exceed $m^{-3/2}$. This time \eqref{eq:transfer} gives
+\eqref{eq:station} even when the dispersion is arbitrarily small.
+
+In both cases we can now use Lemma~\ref{lem:cost} with error $o(h)$.
+But \eqref{eq:master} would give
+\[
+      (m+1)h\ge B_m(\delta)-B_m(\delta-z)
+            \ge \frac{c_m'z}{2\sqrt\delta}
+            \ge \left(\frac{1}{2\kappa\sqrt{\lambda_0}}-o(1)\right)mh ,
+\]
+impossible by the choice of $\lambda_0$. For $h=0$ we have $z=0$
+and the triangle comparison is exact. Together with the lower
+construction \eqref{eq:gram}, this proves
+$\liminf m^2t_m\ge\lambda_*$.
+
+\subsection{A planar family with two independent losses}\label{sec:four}
+
+Put $\epsilon=1/m$ and retain $s=1/(m+1)$. For any nonnegative
+$x,w\to0$ with $x+w>0$, we will construct examples satisfying
+\begin{equation}\label{eq:family}
+ \delta=(9/2-\sqrt6)\epsilon x+w^2+o(\epsilon x+w^2),
+ \qquad \Delta\ge2x+w+o(x+w).
+\end{equation}
+The parameter $x$ moves one point away from the first long block.
+The parameter $w$ changes the triangle. To separate the two costs
+we prescribe the potentials before imposing planarity.
+
+Use sites $X,Y,Z,W$ in cyclic order with multiplicities $m-1,1,1,m$.
+The singleton index $k$ is at $Z$. Before normalization the distances
+are
+\[
+ XW=1,\quad XY=x,\quad YW=1-x+D_1,\quad XZ=b,\quad WZ=c,\quad
+ YZ=b-x+E_1 .
+\]
+Here $b,c$ are site distances, temporarily replacing the arc means.
+For $0\le E_1\le2\epsilon x$ set
+\begin{equation}\label{eq:design}
+ \begin{aligned}
+ D_1&=(2\epsilon+s)x-sE_1,\qquad C_1=(1+\epsilon)(2x-D_1)+2w,\\
+ b&=\frac{1+2\epsilon x-\epsilon E_1+sw-C_1}{2-s},\qquad c=b+C_1 .
+ \end{aligned}
+\end{equation}
+
+\input{four}
+
+\smhead{Realization.}
+Place $X=(0,0)$ and $W=(1,0)$. For $x>0$, let $\phi,\alpha$ be
+the angles above the horizontal of $XY,XZ$, as given by their
+prescribed distances to $W$. Uniformly over the indicated $E_1$,
+\[
+ \begin{aligned}
+ 1-\cos\phi&=\frac{D_1(2-2x+D_1)}{2x}=(3+o(1))\epsilon,\\
+ 1-\cos\alpha&=\frac{(b+c-1)(1+c-b)}{2b}=(1/2+o(1))\epsilon .
+ \end{aligned}
+\]
+Indeed $b,c\to1/2$ and $b+c-1=sb+2\epsilon x-\epsilon E_1+sw$.
+The angles therefore exist for large $m$, with
+$\phi=(\sqrt6+o(1))\sqrt\epsilon$ and
+$\alpha=(1+o(1))\sqrt\epsilon$. For the resulting planar distance
+$R(E_1)$ between $Y$ and $Z$,
+\[
+ x+R(E_1)-b
+     =\frac{2bx(1-\cos(\phi-\alpha))}{R(E_1)+b-x}
+     =(7/2-\sqrt6+o(1))\epsilon x .
+\]
+This continuous function takes values strictly between $0$ and
+$2\epsilon x$. It has a fixed point, giving all six distances.
+If $x=0$, set $Y=X$ and $D_1=E_1=0$, using only the formula for
+$\alpha$.
+
+\smhead{Maximum over the masses.}
+Use the trial masses
+$\ell=(\mu(1-\epsilon),\mu\epsilon,\nu,\mu)$ on the four sites.
+Their potentials divided by $\mu$ are, by \eqref{eq:design},
+\[
+           P,\quad P,\quad P+sw,\quad P+2sw,\qquad P=1+\epsilon x+sb .
+\]
+Thus $C_0=Q_d(\ell)=2\mu(P+sw)$. For the capacity $C$ before
+normalization we claim
+\begin{equation}\label{eq:massgap}
+             C-C_0=4\nu^2 w^2(1+o(1)).
+\end{equation}
+Indeed vary the four masses by $(-u-r/2-v,\,v,\,r,\,u-r/2)$.
+The increase divided by four equals
+\[
+ \begin{aligned}
+  &2\nu wu-u^2+(c-b)ur-\big((b+c)/2-1/4\big)r^2\\
+  &\hspace{24mm}{}+v\big[(-2x+D_1)u+(-x-D_1/2+E_1)r\big]-xv^2 .
+ \end{aligned}
+\]
+The second line is bounded above by $O(x)(u^2+r^2)$ by completing
+the square, and vanishes for $x=0$. Hence the increase divided by
+four is at most $2\nu wu-(1-o(1))u^2-(1/4-o(1))r^2$.
+Conversely $r=v=0$, $u=\nu w$ is feasible and gives exactly
+$\nu^2w^2$. This also proves zero gain when $w=0$.
+
+\smhead{Score and displacement.}
+Here the raw score is
+\[
+    F_k/m^2=(1-\epsilon)E_1+\epsilon(1+\epsilon)x-\epsilon D_1 .
+\]
+For example, the mean from the first block to the last is
+$1-\epsilon(x-D_1)$, the mean to $Z$ is $b-\epsilon(x-E_1)$ and
+the internal mean is $2\epsilon(1-\epsilon)x$.
+Divide by $C\to1$ and use $4L_m\nu^2\to1$.
+The deficit $(F_k/m^2+L_m(C-C_0))/C$ has the first expansion
+in \eqref{eq:family}. At $x=w=0$ let
+$b_0=1/(2-s)$ and $C_{\rm base}=2\mu(1+sb_0)$, so
+$b_0/C_{\rm base}=b_*$. By \eqref{eq:design} and \eqref{eq:massgap},
+\[
+       b=b_0-x-w+O(\epsilon(x+w)),\qquad C-C_{\rm base}=O(\epsilon(x+w)).
+\]
+Hence $YZ/C=b_*-2x-w+o(x+w)$. The closest possible entry in
+any rotation is $b_*$, proving \eqref{eq:family}.
+
+\subsection{Completing the transition law}
+
+Write $\gamma=9/2-\sqrt6=2/\kappa$. For $m^2t\to\lambda>\lambda_*$
+finite, choose $\lambda_*<\lambda'<\lambda$ and take
+\[
+      w=\frac1{2\kappa m},\qquad x=\frac{\lambda'-\lambda_*}{\gamma m}.
+\]
+Then $m^2\delta\to\lambda'$ and $\liminf m\Delta\ge\Phi(\lambda')$.
+Let $\lambda'\uparrow\lambda$. The resulting lower bound is strictly
+larger than $\sqrt\lambda$. This proves $\limsup m^2t_m\le\lambda_*$
+by taking $t=\lambda/m^2$. For $m^2t\to\infty$, $mt\to0$, use
+$w=0$, $x=(1-\xi)mt/\gamma$ with fixed $0<\xi<1$ and then let
+$\xi\downarrow0$. Below and at the transition the three-site example
+suffices. The upper bound in \eqref{eq:asymptotic} matches these
+values, since its maximum is at $z=0$ or
+$z=t-(c_m')^2/(4\kappa^2m^2)$ when positive.
+If $m^2t\to0$, \eqref{eq:exact} gives the required $o(mt)$ error
+directly. Subsequence selection now proves \eqref{eq:modulus} in full.
+
+Finally take $w=0$ in \eqref{eq:family}. There are constants
+$\eta>0$ and $N$ such that for every $m\ge N$ and $0<x<\eta$
+there is a planar example with
+$\delta\le(\gamma+1)x/m$ and $\Delta\ge x$.
+Otherwise we could take $m\to\infty$ and $x\to0$ with these bounds
+failing, contradicting the joint estimates just proved. If $mt\ge c>0$
+on a subsequence, fix $0<x<\min\{\eta,c/(\gamma+1)\}$.
+Then $M_m(t)\ge x$ on its tail. This proves the last assertion of
+Theorem~\ref{th:stability}.
+\qed
+
+\subsection{The shape of every nearly sharp list}\label{sec:shape}
+
+The upper bound forces the fourth site to come from the end of a
+long block next to the singleton. This identifies the full distance
+table to first order, including the labels.
+
+\begin{theorem}[Rigidity at the stability scale]\label{th:shape}
+Let $m\to\infty$, $t>0$, $mt\to0$ and consider normalized lists
+with $\delta\le t$. Put
+\[
+ w=\min\{\sqrt t,1/(2\kappa m)\},\qquad
+ x=\tfrac12\kappa m(t-w^2),\qquad R=2x+w .
+\]
+Then $R\sim M_m(t)$. We have $\Delta/M_m(t)\to1$ if and only if,
+after a cyclic shift and possibly a reversal for each list, the
+ordered classes $X,Y,Z,W$ of sizes $m-1,1,1,m$ satisfy the table below
+with a uniform additive error $o(R)$.
+\begin{equation}\label{eq:shape}
+\begin{array}{c|cccc}
+       &X&Y&Z&W\\ \hline
+ X & 0 & x & b_*-x-w & a_*\\
+ Y &   & 0 & b_*-2x-w & a_*-x\\
+ Z &   &   & 0 & b_*+x+w\\
+ W &   &   &   & 0
+\end{array}
+\end{equation}
+A diagonal entry describes all pairs within that class.
+\end{theorem}
+
+\begin{proof}
+Replacing $c_m'$ by $1$ in \eqref{eq:modulus} changes the maximum
+by $O(\sqrt t/m)$. The new maximum is $R$, which dominates both
+$\sqrt t$ and $\kappa mt$. Thus $M_m(t)\sim R$. The table suffices
+because the entry $YZ$ differs by $R+o(R)$ from $b_*$, its nearest
+possible value in any rotated equality array.
+
+Conversely, assume $\Delta\sim R$. We may pass to subsequences with
+$m^2t\to\lambda\in[0,\infty]$ and $z/t,\delta/t$ converging, using
+Lemma~\ref{lem:local}. It suffices to produce the required labelling
+on each such subsequence, since we can minimize the table error
+over the finitely many labellings at each size. When $\lambda=0$ we have $mh\le4mt=o(R)$.
+For $0<\lambda<\infty$, write $u=\lim z/t$ and $v=\lim\delta/t$.
+By \eqref{eq:asymptotic},
+\[
+  \Phi(\lambda)\le\sqrt{\lambda(v-u)}+\kappa\lambda u,\qquad
+                     0\le u\le v\le1 .
+\]
+The right side has its unique maximum at $v=1$,
+$u=\max\{0,1-\lambda_*/\lambda\}$. For $\lambda=\infty$ divide
+\eqref{eq:asymptotic} by $mt$ to see that $z/t\to1$.
+
+If $\lambda\le\lambda_*$, then $x=o(R)$ and $mh=o(R)$.
+Both long blocks have diameter $o(R)$ and $a=a_*+o(R)$ by
+\eqref{eq:longmass}. Since $b+c=2b_*+o(R)$, an error of size
+$R+o(R)$ forces $b=b_*-R+o(R)$ and $c=b_*+R+o(R)$ after a
+possible reversal. This gives the table with the last member of
+the first block used as $Y$.
+
+Suppose now that $\lambda>\lambda_*$. We have $x\asymp R$,
+$\kappa m z=2x+o(R)$ and $c_m'\sqrt{\delta-z}=w+o(R)$.
+By \eqref{eq:master}, $mh\ge2x+o(R)$, so $h$ is comparable to
+$\delta$. Hence \eqref{eq:station} holds, and Lemma~\ref{lem:cost}
+gives $mh=2x+o(R)$ and $z/h\to1/\kappa$.
+Choose the orientation with $h_A=h$. By \eqref{eq:costslack}
+and strict decrease of $\Psi$, we must have
+\[
+        h_B=o(h),\qquad D_{i_A}=(1/2+o(1))mh=x+o(R).
+\]
+Also $V_{i_A}=O(h)$ by the bounds on $T_A,T_B-J$.
+Set $Y=i_A$, $X=A\setminus\{Y\}$, $Z=k$ and $W=B$.
+The ordered sum within $X$ is $m^2h-2mD_Y=o(m^2h)$.
+Any pair in $X$ has distance at most this sum divided by $|X|$,
+by averaging paths through members of $X$. Thus $X$ and $W$
+both have diameter $o(R)$. Every $XY$ distance is $x+o(R)$.
+Also $U_Y=O(h)$ by \eqref{eq:uv}, so $a_Y=a-x+o(R)$ and
+$b_Y=b-x+o(R)$. Removing $Y$ changes the means by
+\[
+ d(X,W)-a=\frac{a-a_Y}{m-1},\qquad
+ d(X,Z)-b=\frac{b-b_Y}{m-1},
+\]
+both $O(R/m)$. The diameter bounds therefore give the same estimates
+entrywise up to $o(R)$.
+
+Finally $a=a_*+o(R)$, $b+c=2b_*+o(R)$ and
+\eqref{eq:shortmass} gives $b=b_*-x-w'+o(R)$ for
+$w'=-q_B/(2\nu)$ with $|w'|\le w+o(R)$. This gives
+\eqref{eq:shape} with $w'$ in place of $w$. Every error except
+that at $YZ$ is at most $x+w+o(R)$ for this choice of singleton.
+Thus $|2x+w'|\ge2x+w+o(R)$. Since $x\asymp R$, this forces
+$w'=w+o(R)$, completing the proof.
+\end{proof}

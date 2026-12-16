@@ -1,0 +1,35 @@
+Exact rational checks passed for 301 sizes.
+Four-site figure, maximum residual at the rounded coordinates = 4.734e-10.
+Observed lower bounds from YZ, using 130-digit decimal arithmetic.
+small = error/sqrt(deficit), large = error/(m*deficit), numeric and edge = m*error.
+edge uses lambda = 1/(4*kappa^2).
+ small m=1000         observed=1.0010003756 limit=1.0000000000  table error/R=1.000e-3
+ small m=1000000      observed=1.0000010000 limit=1.0000000000  table error/R=1.000e-6
+ small m=10000000000  observed=1.0000000001 limit=1.0000000000  table error/R=1.000e-10
+   .01 m=1000         observed=0.0999999751 limit=0.1000000000  table error/R=1.000e-3
+   .01 m=1000000      observed=0.1000000000 limit=0.1000000000  table error/R=1.000e-6
+   .01 m=10000000000  observed=0.1000000000 limit=0.1000000000  table error/R=1.000e-10
+   .25 m=1000         observed=0.4999998754 limit=0.5000000000  table error/R=9.999e-4
+   .25 m=1000000      observed=0.5000000000 limit=0.5000000000  table error/R=1.000e-6
+   .25 m=10000000000  observed=0.5000000000 limit=0.5000000000  table error/R=1.000e-10
+  .262 m=1000         observed=0.5118592281 limit=0.5118593557  table error/R=9.999e-4
+  .262 m=1000000      observed=0.5118593557 limit=0.5118593557  table error/R=1.000e-6
+  .262 m=10000000000  observed=0.5118593557 limit=0.5118593557  table error/R=1.000e-10
+  edge m=1000         observed=0.5126274365 limit=0.5126275643  table error/R=9.999e-4
+  edge m=1000000      observed=0.5126275643 limit=0.5126275643  table error/R=1.000e-6
+  edge m=10000000000  observed=0.5126275643 limit=0.5126275643  table error/R=1.000e-10
+  .264 m=1000         observed=0.5138093250 limit=0.5138106653  table error/R=9.993e-4
+  .264 m=1000000      observed=0.5138106640 limit=0.5138106653  table error/R=1.000e-6
+  .264 m=10000000000  observed=0.5138106653 limit=0.5138106653  table error/R=1.000e-10
+    .3 m=1000         observed=0.5488865531 limit=0.5489238766  table error/R=1.001e-3
+    .3 m=1000000      observed=0.5489238394 limit=0.5489238766  table error/R=1.001e-6
+    .3 m=10000000000  observed=0.5489238766 limit=0.5489238766  table error/R=1.001e-10
+     1 m=1000         observed=1.2309442572 limit=1.2316807636  table error/R=1.402e-3
+     1 m=1000000      observed=1.2316800264 limit=1.2316807636  table error/R=1.402e-6
+     1 m=10000000000  observed=1.2316807635 limit=1.2316807636  table error/R=1.402e-10
+     4 m=1000         observed=4.1540592913 limit=4.1577817079  table error/R=4.134e-3
+     4 m=1000000      observed=4.1577779707 limit=4.1577817079  table error/R=4.120e-6
+     4 m=10000000000  observed=4.1577817076 limit=4.1577817079  table error/R=4.120e-10
+ large m=1000         observed=1.0405245888 limit=0.9753669814  table error/R=6.221e-2
+ large m=1000000      observed=0.9772848104 limit=0.9753669814  table error/R=1.838e-3
+ large m=10000000000  observed=0.9753861167 limit=0.9753669814  table error/R=1.834e-5

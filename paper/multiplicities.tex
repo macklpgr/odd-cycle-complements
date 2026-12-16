@@ -1,0 +1,418 @@
+\section{Three sites with arbitrary multiplicities}\label{sec:sites}
+
+Write $\widehat M_m(t)$ for the worst error on at most three sites,
+allowing all orders and multiplicities. Every three-point metric is planar.
+Theorem~\ref{th:allthree} gives the full law for $m\ge5$.
+
+\begingroup\setlength{\intextsep}{8pt}
+\input{orders}
+\endgroup
+
+\begin{prop}[First change of multiplicities]\label{prop:second}
+For $m\ge3$ put
+\[
+ x=m^2-m-1,\qquad y=2m-1,\qquad z=2m-3,\qquad H=xy+xz+yz ,
+\]
+and set
+\begin{equation}\label{eq:second}
+ g_m=L_m-\frac{H^2}{4xyz}
+   =\frac{(m-2)(4m^3-5m^2-8m+11)}{4(m+1)xyz}\sim\frac1{4m}.
+\end{equation}
+Every normalized list on at most three sites with $\delta<g_m$
+consists of three distinct sites on arcs of sizes $m,m,1$.
+At $\delta=g_m$ the only other possibility has arcs of sizes
+$m,m-1,2$, with the three distances determined by these sizes.
+In particular
+\begin{equation}\label{eq:jump}
+ \widehat M_m(t)=B_m(t)\quad(0\le t<g_m),\qquad
+ \widehat M_m(g_m)=b_*>B_m(g_m).
+\end{equation}
+\end{prop}
+
+\begin{proof}
+We refine the cut comparison of Tomar \cite[Proposition~8.10]{tomar}.
+Write $T=m(m+1)-2$ and $R=H^2/(4xyz)$. For a site occurring
+$a_i$ times, let $c_i$ count the complement edges leaving its class.
+If the class has $k_i$ runs around the cycle, exactly $2k_i$ sides
+leave it. Thus
+\[
+     c_i=\bar c_i-2(k_i-1),\qquad \bar c_i=a_i(n-a_i)-2\le T .
+\]
+The arcs with sizes $m,m-1,2$ give pair counts $x,y,z$ in that order
+for pairs $12,13,23$, hence cuts
+$c^*=(x+y,x+z,y+z)=(T,T-2,4m-4)$. The numbers
+\[
+   q_1=1-2xy/H,\qquad q_2=1-2xz/H,\qquad q_3=1-2yz/H
+\]
+sum to one and satisfy $R q_i^2=R-c_i^*$. They are positive,
+since $x\ge y\ge z$ and $H-2xy=2m^2-6m+5>0$.
+Thus $T<R<L_m$ by \eqref{eq:second}, so $0<g_m<t_0<1/4$.
+One site has zero capacity. Two normalized sites have distance one
+and give $E\le T$.
+
+\smhead{A mass test.}
+Write the three distances as $l_i+l_j$ for $i\ne j$, with $l_i\ge0$
+by the triangle inequalities. Then $E=\sum_i c_i l_i$ and a law of
+class masses $p_i$ gives $Q=4\sum_i p_i(1-p_i)l_i\le\sum_i l_i$.
+In particular $\sum_i l_i\ge C=1$.
+If
+\begin{equation}\label{eq:rootcut}
+                  s_R:=\sum_i\sqrt{R-c_i}\ge\sqrt R ,
+\end{equation}
+put $q'_i=\sqrt{R-c_i}/s_R$ and $p_i=(1-q'_i)/2$. Since $c_i\le T<R$,
+these are interior probability vectors. Now
+\[
+  4R p_i(1-p_i)-c_i=(R-c_i)(1-R/s_R^2)\ge0 .
+\]
+Multiplying by $l_i$ and summing gives $E\le RQ\le R$. If
+\eqref{eq:rootcut} is strict, all three coefficients are positive,
+so $E<R$ even if one arm vanishes.
+
+\smhead{The second partition.}
+If sizes $m,m,1$ do not form three arcs, at least one long class
+is not an arc. The three cuts are bounded, after ordering, by $T,T-2,2m-2$,
+so \eqref{eq:rootcut} is strict by comparison with $c^*$.
+For other sizes put $\tau=1/4-(R-T)\in(0,1/4)$,
+$t_i=|a_i-n/2|$ and $f(t)=\sqrt{t^2-\tau}$ for $t\ge1/2$.
+It suffices to compare $\sum_i f(t_i)=\sum_i\sqrt{R-\bar c_i}$
+with the value $\sqrt R$ at the sizes $m,m-1,2$.
+
+If all sizes are at most $m$ they are at least two, since size one
+would force $m,m,1$. The plane $\sum_i a_i=2m+1$ in the box
+$[2,m]^3$ has precisely the permutations of $(m,m-1,2)$ as vertices,
+as is seen by fixing two coordinates at bounds. Since $f$ is strictly
+concave and $t_i=n/2-a_i$, the minimum is attained only at those
+vertices. If some size exceeds $m$, then $\sum_i t_i\ge n/2+1$.
+The function $\varepsilon(t)=t-f(t)$ is positive and decreasing,
+with $\varepsilon(1/2)<1/2$. Thus
+\[
+ \sum_i f(t_i)\ge n/2+1-3\varepsilon(1/2)>n/2-\varepsilon(1/2)
+     >\sqrt R ,
+\]
+where the last comparison uses the three sizes $m,m-1,2$.
+Hence equality in \eqref{eq:rootcut} outside the original block
+pattern requires exactly those sizes and three arcs.
+
+\smhead{Equality and the jump.}
+Here $q'_i=q_i$. Equality requires the interior masses $p_i$ to
+maximize $Q$, so the three derivatives $4q_i l_i$ are equal and
+positive since some $l_i>0$.
+Conversely $l_i$ proportional to $1/q_i$ gives a maximum at these
+masses by concavity. Scaling to $C=1$ determines the distances
+uniquely and gives $E=R$.
+
+Every site occurs at least twice. Any choice of singleton therefore
+costs at least $b_*$. To see that this suffices, note that
+$q_2\ge3q_1$ since $H-2xz=6m^2-10m+1$. Thus
+$l_1\ge3l_2\ge3l_3$, giving
+$2(l_2+l_3)\le l_1+l_2\le1$. Also $\sum l_i\ge C=1$,
+so $l_1\ge1/2$. Use as singleton the occurrence of site 3 adjacent
+to site 1. One block is all site 1, the other consists of site 2
+and the remaining occurrence of site 3. Every internal distance
+is at most $1/2$. Across the blocks both the distance and $a_*$
+lie in $[1/2,1]$. Errors involving the singleton are at most
+$b_*>1/2$ since all distances lie in $[0,1]$. Equation~\eqref{eq:three}
+now gives \eqref{eq:jump}.
+\end{proof}
+
+If $m^2t\to\lambda\in(\lambda_*,\infty)$, then $t<g_m$ eventually.
+By \eqref{eq:jump} and \eqref{eq:phi},
+$m\widehat M_m(t)\to\sqrt\lambda<\Phi(\lambda)$.
+If $m^2t\to\infty$ and $mt\to0$, then $\widehat M_m(t)=B_m(t)=o(mt)$
+eventually. In both regimes the improved leading constant requires
+at least four sites.
+
+\subsection{The second jump}
+
+After the first change there is a whole interval on which more
+multiplicities become possible but the worst error stays constant.
+A second jump occurs when no class is large enough to fill a long arc.
+
+\begin{prop}\label{prop:jump2}
+Let $m\ge5$, $T=m(m+1)-2$, and put
+\begin{equation}\label{eq:sigma}
+ r=\frac{(m-4)^2}{4m(m-2)},\qquad R=T+r,\qquad
+ \sigma_m=L_m-R=\frac{2m^2-3m-8}{2m(m-2)(m+1)}\sim\frac1m .
+\end{equation}
+Then
+\begin{equation}\label{eq:jump2}
+ \widehat M_m(t)=b_*\quad(g_m\le t<\sigma_m),\qquad
+ \widehat M_m(\sigma_m)=a_* .
+\end{equation}
+A list on at most three sites with $\delta<\sigma_m$ uses exactly three.
+Up to rotation, reversal and relabelling, its possible orders are exactly three arcs
+of sizes $m,m-j,j+1$ for integers $0\le j\le(m-1)/2$.
+The smallest deficit for each such order is
+\begin{equation}\label{eq:orders}
+ g_{m,j}=t_0-\frac{(m-2+(m-1)/z)^2}{4(m^2-(m-1)/z)},
+ \qquad z=(m-j)(j+1)-1 .
+\end{equation}
+These values increase strictly with $j$, starting at $0,g_m$.
+For each fixed $j$, $m g_{m,j}\to j/(2j+2)$.
+\end{prop}
+
+\begin{proof}
+Use the cut test \eqref{eq:rootcut} with $R$ now as in
+\eqref{eq:sigma}. As before $T<R<L_m$, so two sites are excluded
+for $E\ge R$. In the notation of Proposition~\ref{prop:second},
+$\tau=1/4-r$. There are two useful comparisons at the \emph{same}
+value of $R$. In the table $N=2m^2-m-4$ and
+$q_i=\sqrt{1-c_i/R}$. Using $4m(m-2)R=N^2$ gives
+\[
+\begin{array}{c|ccc|ccc}
+ &c_1&c_2&c_3&Nq_1&Nq_2&Nq_3\\ \hline
+ \mathrm{I}& T-2&T-2&6m-8&3m-4&3m-4&2m^2-7m+4\\
+ \mathrm{II}& T&T-2&4m-6&m-4&3m-4&2m^2-5m+4
+\end{array}
+\]
+In each row the $q_i$ are positive and sum to one. Thus each has
+maximum $R$ with unique distances as in Proposition~\ref{prop:second}.
+
+\smhead{Which orders can reach $R$?}
+If all sizes are at most $m-1$, each is at least three. The same
+strict concavity argument on $[3,m-1]^3$ gives row I as the only
+equality case, with three arcs of sizes $m-1,m-1,3$.
+
+If any size exceeds $m$, then $\sum t_i\ge n/2+1$ and the two smaller classes
+have $t_i\ge3/2$. Since $\varepsilon(1/2)<1/2$ and
+$\varepsilon(3/2)=\tau/(3/2+f(3/2))<1/4$, the radical sum exceeds
+$n/2>\sqrt R$.
+
+It remains to consider a class of size $m$. For sizes $m,m,1$,
+any non-arc gives strict inequality in the cut test by comparison
+with row II. Otherwise the two smaller sizes lie in $[2,m-1]$ and
+sum to $m+1$. Their contribution to $\sum f(t_i)$ is minimized at
+$m-1,2$. A non-arc increases the radical sum by at least
+\[
+ \sqrt{f(m-3/2)^2+2}-f(m-3/2),
+\]
+since $\sqrt{u^2+2}-u$ decreases strictly and all $t_i\le m-3/2$.
+Together these bounds give row II. Equality permits just one extra
+run, in the class with $t_i=m-3/2$. Thus the size-two class splits
+into singletons separating the arcs of sizes $m,m-1$.
+
+\smhead{Attainability of the orders.}
+On arcs of sizes $m,m-j,j+1$ the pair counts are
+$x=m(m-j)-1$, $y=m(j+1)-1$ and $z$ as in \eqref{eq:orders}.
+They satisfy
+\[
+ x\ge y\ge z,\qquad x+y=T,\quad xy=m^2z-m+1,\quad
+ Tz-xy=(m-2)z+m-1>0.
+\]
+Thus the three positive $q_i$ of Proposition~\ref{prop:second},
+computed with these pair counts, give the maximum
+\[
+ \frac{(xy+Tz)^2}{4xyz}=T+\frac{(Tz-xy)^2}{4xyz}
+   > T+\frac{(m-2)^2}{4m^2}>R .
+\]
+The last inequality is $(m-2)^3>m(m-4)^2$. This proves
+\eqref{eq:orders}. The integer values of $z$ increase strictly
+with $j$, so the deficits do too. Substitution of
+$z=(j+1)m+O(1)$ gives the stated limit.
+
+\smhead{Why the error stays constant.}
+Suppose $E\ge R$ with a class of size $m$ and $j\ge1$.
+It is an arc, even in row II. Moving the other two classes
+to single arcs can only increase $E$ since all $l_i\ge0$.
+We show $u=d_{23}<1/2$. Set $F=x d_{12}+y d_{13}$ and
+$D=\sqrt{1-4xyu/T^2}$, real since $4xy\le T^2$ and $u\le1$.
+Testing masses $1-v,vx/T,vy/T$ gives
+\[
+ 4v(1-v)F/T+(1-D^2)v^2\le1 .
+\]
+Take $v=1/(1+D)$ if $D>0$. At $D=0$ cancel $1-v$ first and
+let $v\uparrow1$. In both cases $E\le F+zu\le T(1+D)/2+zu$.
+Since $z\le(m+1)^2/4-1$, we have $T-2z\ge(m^2-1)/2>0$.
+We may therefore square $TD/2<T/2+r-zu$. The upper bound is
+less than $R$ exactly when
+\[
+ P(u)=(r-zu)^2+Tr-((m-2)z+m-1)u>0 .
+\]
+But $z\ge2m-3$ implies $P'(1/2)=z(z-2r-m+2)-(m-1)>0$ and
+\[
+ 4P(1/2)=z(z-2m+4-4r)-2(m-1)+4Tr+4r^2
+ \ge -1+4r(m^2-m+1)+4r^2>0 .
+\]
+The product in $z$ increases for $z\ge2m-3$, and
+$4r=(1-4/m)(1-2/(m-2))$ increases from $1/15$.
+Convexity of $P$ rules out $u\ge1/2$. Thus $l_1+u=\sum_i l_i\ge1$
+gives $l_1>1/2$. Aligning the $m$-arc gives error at most $b_*$,
+and every singleton costs at least $b_*$ since its site repeats.
+This includes row II. For $j=0$, \eqref{eq:three} gives error
+strictly below $b_*$ since $\sigma_m<t_0$.
+
+\smhead{Why the error jumps.}
+Only row I remains. Every class has size less than $m$, so each
+long arc meets at least two of the three classes. Some class meets
+both arcs, giving a zero distance at cost $a_*$ for every shift.
+Put $u=q_1/(1-q_1)=(3m-4)/(2m(m-2))$. The row I mass calculation gives
+$d_{12}=1-u^2$ and $d_{13}=d_{23}=(1+u)/2$. Since
+$u_*\le u\le1/2$, all three are at most $a_*$. Thus the error
+is exactly $a_*$, proving \eqref{eq:jump2}.
+\end{proof}
+
+\subsection{The complete three-site law}
+
+To exceed $a_*$, every rotation must put a long distance \emph{inside} a block.
+
+\begin{theorem}\label{th:allthree}
+Let $m\ge5$ and write
+\[
+    J(u)=(2m-2)u-(m^2-m-2)u^2,\qquad
+    t_1=3b_*,\qquad t_2=t_0+2 .
+\]
+Taking the supremum over all metric spaces and all normalized
+lists on at most three sites, we have
+\begin{equation}\label{eq:allthree}
+ \widehat M_m(t)=
+ \begin{cases}
+ B_m(t) & 0\le t<g_m,\\
+ b_* & g_m\le t<\sigma_m,\\
+ a_* & \sigma_m\le t\le t_1,\\
+ 1-u^2,\quad J(u)=t_2-t,\quad 0\le u\le u_* & t_1<t<t_2,\\
+ 1 & t\ge t_2 .
+ \end{cases}
+\end{equation}
+Every value is attained in the plane.
+\end{theorem}
+
+\begin{proof}
+The earlier propositions give the formula through $\sigma_m$.
+Recall $T=m(m+1)-2$. For $0\le u<u_*$ write $D=1-u^2>a_*$.
+We prove
+\begin{equation}\label{eq:largepair}
+ \Delta\ge D\quad\Longrightarrow\quad E\le T-2+J(u),
+\end{equation}
+with equality attainable at $\Delta=D$. To see why this suffices,
+note that $J(0)=0$, $J(u_*)=t_2-t_1$ and $J'(u)\ge J'(u_*)=m$.
+Since $L_m=T+t_0$, an error $\Delta=1-u^2>a_*$ requires
+$\delta\ge t_2-J(u)>t_1$. Thus the plateau lasts through $t_1$.
+For $t_1<t<t_2$, the smallest feasible $u$ is the unique root
+of $J(u)=t_2-t$, giving the largest error. At $t_2$, $u=0$
+attains the universal bound one.
+
+\smhead{An order forcing a large error.}
+Take the cyclic list
+\[
+                 A^{m-1}\ B\ C^2\ B^{m-1}
+\]
+with $d_{AB}=D$, $d_{AC}=d_{BC}=(1+u)/2$. These planar distances
+have capacity one by Section~\ref{sec:three}. Every arc of length
+$m$ meeting $A$ also meets $B$, since both ends of the $A$ run
+are flanked by $B$. Removing one singleton leaves at least one $A$,
+so every shift costs at least $D$. All distances and template entries
+lie in $[0,D]$ since $(1+u)/2\le D$. Thus $\Delta=D$. The cuts
+$T-2,T-2,4m-4$ give $E=T-2+J(u)$.
+
+\smhead{Large pairs.}
+Assume $\Delta\ge D$. Call a pair large if its distance is at least $D$.
+Errors against $a_*,b_*$ are at most $a_*$, so every shift puts a
+large pair inside a block. A site with cut $T$ fills an arc of size
+$m$ or $m+1$. Align it, making an endpoint the singleton in the
+latter case. No internal large pair then meets this site. All cuts
+are even since $n$ is odd. Thus two sites give $E\le T-2$.
+Three large pairs would give $Q\ge4D/3>1$ at equal masses.
+
+Suppose $AB$ and $AC$ are large. Then $c_A\le T-2$.
+The test with class masses $1-v,v/2,v/2$ gives
+$4v(1-v)D+v^2 d_{BC}\le1$. Taking $v=1/(2D)\in[1/2,1)$ gives
+$d_{BC}\le4D(1-D)$. Since $2l_A+d_{BC}=d_{AB}+d_{AC}\le2$,
+\[
+ E\le T-2+(T+2)d_{BC}/2\le T-2+2m(m+1)u^2
+       \le T-2+J(u),
+\]
+where $J(u)-2m(m+1)u^2\ge u(m-2)/2$ by $u\le u_*$.
+
+\smhead{One large pair.}
+If only $AB$ is large, it occurs inside a long arc at every shift.
+Thus neither cut is $T$ and $\Delta=d_{AB}$. Raising $D$ to $d_{AB}$
+can only decrease $J(u)$. Write the multiplicities and cut losses as
+\[
+ \begin{gathered}
+  a=m-p,\qquad b=m-q,\qquad c=p+q+1,\\
+  P=T-2-c_A\ge0,\qquad Q=T-2-c_B\ge0 .
+ \end{gathered}
+\]
+Even for negative $p$ or $q$ we have $P\ge p(p+1)-2$, improved to
+$P\ge p(p+1)$ if $A$ is not an arc, and likewise for $Q$.
+
+Let $\alpha=l_A,\ \beta=l_B,\ w=l_C$. Then $\alpha+\beta=D$.
+Since $AB$ is strictly longest, $\alpha,\beta>w\ge0$.
+Maximizing over the three masses gives
+\[
+  1=D+\frac{w^2}{w+\alpha\beta/D},\qquad
+  w\le\frac{u(1+u)}2,\qquad
+  w\le u^2+u\sqrt{\alpha\beta/D}.
+\]
+Indeed the maximizing masses for positive arms are
+$(1-q_i)/2$ with $q_i$ proportional to $1/l_i$, so the maximum is
+$\sum l_i-1/\sum(1/l_i)$. At $w=0$ we have $w+\alpha\beta/D>0$
+and equal masses on $A,B$ attain the upper bound
+$\sum l_i=D$. Solve $w^2=u^2(w+\alpha\beta/D)$ using
+$\alpha\beta/D\le D/4$ for the first bound and
+$\sqrt{x+y}\le\sqrt x+\sqrt y$ for the second.
+
+Since $E=(T-2)D-P\alpha-Q\beta+c_C w$, \eqref{eq:largepair}
+amounts to
+\begin{equation}\label{eq:pay}
+        c_C w\le 2(m-1)u(1+u)+P\alpha+Q\beta .
+\end{equation}
+This holds if $u=0$, since $w=0$, or if $c\le2$, since $c_C\le4m-4$.
+Otherwise $3\le c\le2m-1$, $c_C\le2(m-1)c$ and $2(m-1)u<1$.
+Put $h=1-(c-1)u>0$. Using the second bound on $w$ and
+$P\alpha+Q\beta\ge0$, it suffices to have
+\[
+ c\sqrt{\alpha\beta/D}\le h+P\alpha+Q\beta .
+\]
+The right side is $(h/D+P)\alpha+(h/D+Q)\beta$.
+By the arithmetic--geometric mean inequality it is enough that
+\begin{equation}\label{eq:integercheck}
+                 4(h+DP)(h+DQ)\ge c^2D .
+\end{equation}
+
+\smhead{The integer check.}
+If $p\le0$, then $q\ge c-1$, $c\le m$, $h\ge1/2$ and
+$Q\ge c(c-1)-2$. The left side of \eqref{eq:integercheck} is
+at least $1+2D(c(c-1)-2)$. Subtracting $c^2D$ leaves $1-D\ge0$
+at $c=3$ and a positive quantity for $c\ge4$. The case $q\le0$
+is symmetric.
+
+Now take $p,q\ge1$. The classes $A,B$ cannot both be arcs.
+If they were, we could extend $A$ to length $m$ inside the complement of $B$,
+an arc of length $m+1+q$. Take a neighbour of this extended arc
+as singleton. One block misses $B$ and the other misses $A$.
+Relabel so $B$ is not an arc. Thus $Q\ge q(q+1)$. If $p\ge2$,
+use $P\ge p^2$, $D(q+1)\ge q$ (since $q+1\le m$) and $c\le2pq$ to get
+\eqref{eq:integercheck}.
+
+Finally let $p=1$, so $c=q+2$. Since $h\ge Dh$, it suffices to show
+$4h(h+q(q+1))\ge(q+2)^2$. For $q=1$ use $h\ge5/6$ since $m\ge5$.
+For $q\ge2$ use $m\ge q+1$ to obtain $h\ge(q+3)/(2(q+2))$.
+With this lower value of $h$, the difference multiplied by
+$(q+2)^2$ is
+\[
+            s^4+12s^3+47s^2+62s+9,\qquad s=q-2 .
+\]
+This proves \eqref{eq:integercheck}, hence \eqref{eq:largepair}
+and the theorem.
+\end{proof}
+
+\smhead{Two steps on the scale $1/m$.}
+For fixed $\alpha\ge0$, Theorem~\ref{th:allthree} gives
+\[
+ \lim_{m\to\infty}\widehat M_m(\alpha/m)=
+ \begin{cases}
+ 0 & 0\le\alpha<1/4,\\
+ 1/2 & 1/4\le\alpha<1,\\
+ 1 & \alpha\ge1 .
+ \end{cases}
+\]
+Indeed \eqref{eq:second} and \eqref{eq:sigma} give
+$mg_m=1/4-5/(16m)+O(m^{-2})$ and
+$m\sigma_m=1-1/(2m)+O(m^{-2})$, so the two boundary values
+belong to the higher steps. For fixed $\alpha$, $\alpha/m<t_1$
+eventually. In particular, for the unrestricted
+problem, $a_*\le M_m(t)\le1$ whenever $m\ge5$ and $mt\ge1$,
+since $\sigma_m<1/m$. Thus a deficit of $1/m$ already permits
+an error tending to one.
+

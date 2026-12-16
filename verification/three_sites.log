@@ -1,0 +1,12 @@
+Identities and attaining masses passed at 302 sizes. All shifts checked for m=3 through 100.
+Final interval. Checked five distances per size, all shifts through m=100.
+Integer inequality across 2216353 ordered size choices through m=150.
+Second threshold and both attaining patterns passed at 300 sizes.
+Every intermediate arc size checked for m=5 through 302.
+Tested 452720 bounds from three and four runs over all sizes for m=5 through 100.
+m=3  words=294  best=121/12  ties=7  sizes=3,2,2  runs=3
+m=4  words=3016  best=27889/1540  ties=18  sizes=4,3,2  runs=3
+m=5  independent projection bounds for 321 forced-pair cut triples
+m=5  words=28490  best=134689/4788  ties=22  sizes=5,4,2  runs=3
+m=6  independent projection bounds for 799 forced-pair cut triples
+m=6  words=261612  best=461041/11484  ties=26  sizes=6,5,2  runs=3
