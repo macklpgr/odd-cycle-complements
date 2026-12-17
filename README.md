@@ -2,7 +2,7 @@
 
 Mack Grenfell · 16 December 2026
 
-[Read the paper](paper/main.pdf) · [TeX source](paper/main.tex) · [Proof guide](verification/guide.md) · [Source comparison](verification/review.md)
+[Read the paper](paper/main.pdf) · [TeX source](paper/main.tex) · [Proof guide](verification/guide.md) · [Source comparison](verification/review.md) · [Citation](#citation)
 
 For a cyclic list of \(2m+1\) points in a CAT(0) space, let \(E\) be the sum of distances between nonconsecutive pairs. Let \(C\) be twice the greatest expected distance between independent samples from the same probability law on the indices. For every \(m\ge2\),
 
@@ -83,3 +83,15 @@ The [majorization notes](majorization/README.md) identify the port of Tejasvi Si
 The manuscript is primarily AI-generated. AI systems developed, wrote and internally reviewed the new proofs and formalizations. These checks do not constitute external peer review.
 
 Mack Grenfell licenses the [manuscript sources](paper/) under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). This grant excludes code and third-party material.
+
+## Citation
+
+[Mack Grenfell](https://orcid.org/0009-0009-6690-5121) (contributor). *Odd cycle complements in CAT(0) spaces*. Preprint, 2026. [hexagon:2612.02946v1](https://hexagonmath.org/2612.02946v1).
+
+The text is primarily AI-generated. The [citation file](CITATION.cff) lists names for contributor credit only.
+
+[GitHub v1](https://github.com/macklpgr/odd-cycle-complements/releases/tag/v1) · [Source and checks at `821bd81f3f16`](https://github.com/macklpgr/odd-cycle-complements/tree/821bd81f3f16366ed4fba286b5fa937e1f0228e1) · [Original release PDF](https://github.com/macklpgr/odd-cycle-complements/releases/download/v1/main.pdf)
+
+SHA-256 of the release PDF
+
+`76592f8aa91e765cd6a932a4a910b9804e868c156833649c04123189e2997499`
