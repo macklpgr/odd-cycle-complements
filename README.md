@@ -4,6 +4,8 @@ Mack Grenfell · 16 December 2026
 
 [Read the paper](paper/main.pdf) · [TeX source](paper/main.tex) · [Proof guide](verification/guide.md) · [Source comparison](verification/review.md) · [Citation](#citation)
 
+> **Review correction · 19 December 2026.** Mack Grenfell did not personally check the mathematical arguments in this paper. The human checking reported on Hexagon for [2612.02946v1](https://hexagonmath.org/2612.02946v1) was entered in error.
+
 For a cyclic list of \(2m+1\) points in a CAT(0) space, let \(E\) be the sum of distances between nonconsecutive pairs. Let \(C\) be twice the greatest expected distance between independent samples from the same probability law on the indices. For every \(m\ge2\),
 
 \[
